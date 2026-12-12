@@ -2,7 +2,6 @@ import { Conversion } from "./Power";
 export const minutes = [4, 4, 10, 10, 6, 6];
 import { useEffect, useState } from "react";
 import images from "./images.json";
-import "./sun.css";
 type Data = Record<string, string>;
 const pictures: Data = images;
 const roles = [

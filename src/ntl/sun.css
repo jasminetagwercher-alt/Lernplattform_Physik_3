@@ -306,3 +306,22 @@
   max-width: min(80vw, 1000px);
   max-height: 68vh;
 }
+@media screen {
+  .ntl {
+    color-scheme: light;
+  }
+  .ntl :is(input, textarea)::placeholder {
+    color: #53617b;
+    opacity: 1;
+  }
+  .ntl button:disabled {
+    color: #485371;
+    background: #e8ecf6;
+    opacity: 1;
+    box-shadow: none;
+  }
+  .ntl :is(button, a, summary):hover {
+    filter: none;
+    text-decoration: underline;
+  }
+}

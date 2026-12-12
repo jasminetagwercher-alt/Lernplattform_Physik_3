@@ -6,6 +6,7 @@ import { useState, useEffect } from "react";
 import catalog from "./catalog.json";
 import { modules, boxes, codes } from "./modules";
 import "./labor.css";
+import "./sun.css";
 import { Team, Timer, Gallery, Solution, draw, assignments } from "./Team";
 type Item = (typeof catalog)[number];
 type Data = Record<string, string>;
