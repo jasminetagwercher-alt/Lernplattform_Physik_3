@@ -31,7 +31,7 @@ const notes: Record<string, string> = {
     "Nur die Lehrkraft polt die abgeschaltete Spule um. Lasst die Spannung dabei ausgeschaltet.",
 };
 export const setting = (id: string) =>
-  volts[id] ? "DC · Gleichspannung · " + volts[id] : "";
+  volts[id] ? "⎓ DC · Gleichspannung · " + volts[id] : "";
 export function Power({ id, full = false }: { id: string; full?: boolean }) {
   if (!volts[id]) return null;
   return (
@@ -41,18 +41,24 @@ export function Power({ id, full = false }: { id: string; full?: boolean }) {
         NTL inno · P3130-3M {id.startsWith("ELS 1.") ? "· Schulvariante" : ""}
       </div>
       {full && (
+        <p>
+          Am Netzgerät gilt <b>⎓ DC für Gleichspannung</b> und{" "}
+          <b>~ AC für Wechselspannung</b>. Hier braucht ihr ⎓ DC.
+        </p>
+      )}
+      {full && (
         <>
           <p>
             Netzgerät ausgeschaltet lassen. Den Baustein P3910-1J als Lücke für
             die Stromversorgung einplanen. Je eine passende Leitung vom Plus-
-            und Minusanschluss des DC-Ausgangs zu je einer Buchse dieses
+            und Minusanschluss des DC-Ausgangs (⎓) zu je einer Buchse dieses
             Bausteins führen.
           </p>
           <div className="connection">
             {(["P3130-3M", "P3310-1S", "P3910-1J"] as const).map((k, i) => (
               <div key={k}>
                 <img src={pics[k]} alt={k} referrerPolicy="no-referrer" />
-                {["DC (+ / −)", "2 Leitungen", "P3910-1J"][i]}
+                {["⎓ DC (+ / −)", "2 Leitungen", "P3910-1J"][i]}
               </div>
             ))}
           </div>
@@ -86,6 +92,15 @@ export function supplyParts(id: string, parts: string[]) {
   ];
 }
 export function Conversion({ id }: { id: string }) {
+  if (id.startsWith("MAS "))
+    return (
+      <p className="ask">
+        Vergleicht die Lage der Teile mit dem Foto.{" "}
+        {id === "MAS 3.5"
+          ? "Achtet besonders auf die Orientierung der Pole im Globus."
+          : "Nutzt die Schritte unter dem Bild für den gesamten Versuch."}
+      </p>
+    );
   return (
     <p className="warn">
       NTL-Original als Orientierung.{" "}

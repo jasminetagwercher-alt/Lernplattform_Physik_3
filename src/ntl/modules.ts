@@ -1,3 +1,4 @@
+import { conductor, magnetic } from "./experiments";
 export const boxes = ["Elektrik 1", "Magnetismus", "Elektromagnetismus"];
 export const codes = ["P9901-4D", "P9902-5M", "P9902-5P"];
 export type Module = {
@@ -5,6 +6,9 @@ export type Module = {
   question: string;
   steps: string[];
   rows: string[];
+  task?: string;
+  quiz?: string[];
+  observations?: string[];
   choices: string[];
   answers: number[];
   hint: string;
@@ -129,17 +133,8 @@ observation(
   "In einem unverzweigten Stromkreis ist die Stromstärke überall gleich. Die Lampe wandelt Energie um.",
   "Wie würdest du jemandem erklären, warum die Lampe trotzdem leuchtet?",
 );
-observation(
-  "ELS 1.7",
-  "Welche Materialien leiten Strom?",
-  "Beobachte den Vergleich eines blanken Metalldrahts mit einem trockenen Kunststoffstück. Die Lehrkraft ergänzt beide Proben.",
-  ["Blanker Kupferdraht", "Trockener Kunststoff"],
-  light,
-  [0, 1],
-  "Wodurch kann sich Ladung gut bewegen?",
-  "Kupfer leitet gut. Trockener, gewöhnlicher Kunststoff isoliert.",
-  "Warum bestehen Kabel aus mehreren Materialien?",
-);
+modules["ELS 1.7"] = conductor;
+Object.assign(modules, magnetic);
 observation(
   "ELS 2.1.1",
   "Wie hängt die Stromstärke von der Spannung ab?",

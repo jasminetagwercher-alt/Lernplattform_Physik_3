@@ -27,7 +27,7 @@ for (const x of catalog) {
 for (const [id, m] of Object.entries(modules)) {
   if (
     !ids.has(id) ||
-    m.rows.length !== m.answers.length ||
+    (m.quiz ?? m.rows).length !== m.answers.length ||
     m.answers.some((i) => !m.choices[i])
   )
     throw Error(id);

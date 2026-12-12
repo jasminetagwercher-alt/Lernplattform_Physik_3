@@ -43,7 +43,7 @@ export function Circuit() {
             Schalter
           </text>
           <text x="80" y="99">
-            DC 1,2 V
+            ⎓ 1,2 V
           </text>
           <text x="224" y="104">
             Lampe

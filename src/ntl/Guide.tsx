@@ -127,8 +127,8 @@ function Instrument({ mode }: { mode: string }) {
           <li>
             Drehschalter auf <b>{dial}</b>.{" "}
             {v
-              ? "Oben rechts im Gleichspannungsbereich."
-              : "Unten im Gleichstrombereich."}
+              ? "Oben rechts im Gleichspannungsbereich V⎓."
+              : "Unten im Gleichstrombereich A⎓."}
           </li>
           <li>
             Schwarz in <b>COM</b> in der Mitte.

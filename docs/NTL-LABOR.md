@@ -27,3 +27,9 @@ Die Abschnittszeiten ersetzen den Gesamtcountdown. Die Zuteilung wird beim erste
 Acht Lernwege zeigen die NTL-Vorlage sofort. MAS 1.1 und ELS 1.1 behalten eine aufrufbare Lösung. Die farbigen Symbole in Guide.tsx verbinden Rollen und Stationen. Die öffentliche Oberfläche nutzt eine schematische VC155-Anzeige. Die lokale Einzelfassung ergänzt das bereitgestellte Foto über das Meta-Element lab-meter. Die gelbe Markierung stellt die gewünschte Schalterstellung dar.
 
 Grundlage für die Bedienung ist die VOLTCRAFT-Bedienungsanleitung VC155, Bestellnummer 124456, Abschnitte Gleichspannungs- und Gleichstrommessung. Für den 10-A-Anschluss gilt in der Übung der strengere Gehäuseaufdruck. ELS 2.1.1 und ELS 6.1 bleiben Vorführungen. Der Strommessbereich 200m ist nur nach Prüfung des maximalen Stroms einschließlich Einschaltspitze vorgesehen.
+
+## V5 · Proben und Magnetismus
+
+ELS 1.7 verwendet sieben Proben aus P3325-1A und fünf Vergleichsproben aus P3325-2A. Vorab nur je ein Stück Zn, Cu, Fe, Me und einen Kohlestab ausgeben. Bleiplatten bleiben bei der Lehrkraft. Die Glühlampe muss mit Kupfer als Kontrolle erkennbar leuchten. Helligkeit und fachliche Einordnung werden getrennt erfasst. Der alte Lernstand von ELS 1.7 ist wegen geänderter Zeilen getrennt.
+
+Die sechs neuen Magnetismus-Lernwege in experiments.ts sind eigene Unterrichtsvorschläge zu den NTL-Materiallisten. Vor dem Unterricht tatsächliche Polmarkierung, Sondenausrichtung und Funktion der Modellteile prüfen. Die Schrift enthält ein ergänztes Gleichspannungssymbol für die PDF-Ausgabe.

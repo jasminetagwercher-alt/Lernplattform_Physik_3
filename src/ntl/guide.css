@@ -180,3 +180,15 @@
   transform-origin: center bottom;
   box-shadow: 0 0 0 1px #171827;
 }
+@font-face {
+  font-family: LaborSymbol;
+  src: url("./Labor.ttf") format("truetype");
+  unicode-range: U+2393;
+}
+.ntl,
+.ntl button,
+.ntl textarea,
+.ntl select,
+.ntl input {
+  font-family: LaborSymbol, "Trebuchet MS", system-ui, sans-serif;
+}

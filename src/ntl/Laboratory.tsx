@@ -34,7 +34,11 @@ function read(k: string) {
 function pack(x: Item) {
   return x.id === "MAS 1.1"
     ? ["P3410-1K   2 Rundstabmagnete · eigene Variante"]
-    : supplyParts(x.id, x.parts);
+    : supplyParts(x.id, x.parts).map((l) =>
+        x.id === "ELS 1.7" && l.startsWith("P3325-2A")
+          ? "P3325-2A 5 Vergleichsproben von der Lehrkraft"
+          : l,
+      );
 }
 function Parts({ x }: { x: Item }) {
   return (
@@ -53,7 +57,10 @@ function Parts({ x }: { x: Item }) {
             ),
         )}
         {x.id === "ELS 1.7" && (
-          <li>Kupferdraht und trockene Kunststoffprobe</li>
+          <li>
+            P3325-2A vorher aufteilen. Nur Zn, Cu, Fe, Me und einen Kohlestab
+            ausgeben. Beide Bleiplatten bleiben bei der Lehrkraft.
+          </li>
         )}
       </ul>
       <details>
@@ -115,7 +122,10 @@ function Library() {
       <div className="intro">
         <small>PHYSIK VERSTEHEN 3　 /　 KAPITEL 03</small>
         <h1>Versuchslabor</h1>
-        <p>10 Lernwege · 103 NTL-Versuche · 12 Experimentierkästen</p>
+        <p>
+          {Object.keys(modules).length} Lernwege · 103 NTL-Versuche · 12
+          Experimentierkästen
+        </p>
       </div>
       <details>
         <summary>Material planen und Packliste drucken</summary>
@@ -294,9 +304,20 @@ function Library() {
     </>
   );
 }
+function observationChoices(id: string, i: number, options: string[]) {
+  if (id === "MAS 2.2") return i < 2 ? options.slice(0, 2) : options.slice(2);
+  if (id === "MAS 3.7")
+    return i < 2
+      ? options.slice(0, 2)
+      : i === 2
+        ? options.slice(2, 4)
+        : options.slice(4);
+  return options;
+}
 function Run({ x }: { x: Item }) {
   const m = modules[id],
-    mag = id === "MAS 1.1",
+    mag = id.startsWith("MAS "),
+    pair = id === "MAS 1.1",
     units: Record<string, string[]> = {
       "ELS 1.3": ["V"],
       "ELS 1.6": ["mA"],
@@ -378,7 +399,7 @@ function Run({ x }: { x: Item }) {
       group +
       "     " +
       new Date().toLocaleDateString("de-AT") +
-      "     Version 3",
+      "     Version 5",
     ...assignments(order).map((r) => r.title + " · " + r.name),
     ...(setting(id) ? [setting(id) + " · P3130-3M"] : []),
     m.question,
@@ -391,7 +412,7 @@ function Run({ x }: { x: Item }) {
     "#Auswertung",
     d.conclusion || "–",
     "Übung: " + points + " / " + m.rows.length * 3 + " Punkte",
-    ...m.rows.map(
+    ...(m.quiz ?? m.rows).map(
       (r, i) =>
         r +
         " · erster Versuch: " +
@@ -478,7 +499,12 @@ function Run({ x }: { x: Item }) {
               new Set(members).size !== members.length
             }
             onClick={() => {
-              const k = ["ntl-v3", id, cls, group].join("/"),
+              const k = [
+                  "ntl-v3",
+                  id === "ELS 1.7" ? "ELS 1.7-v5" : id,
+                  cls,
+                  group,
+                ].join("/"),
                 prev = read(k);
               const same =
                 prev.order?.split("|").sort().join("|") ===
@@ -571,7 +597,8 @@ function Run({ x }: { x: Item }) {
                 <Meter id={id} step={step} />
                 {id === "ELS 1.7" && (
                   <p>
-                    Zusätzlich Kupferdraht und trockene Kunststoffprobe holen.
+                    Holt die fünf Vergleichsproben einzeln bei der Lehrkraft.
+                    Lasst die Bleiplatten im Kasten.
                   </p>
                 )}
                 <strong>
@@ -589,7 +616,9 @@ function Run({ x }: { x: Item }) {
                 </h3>
                 <p>
                   {mag
-                    ? "Wie könnt ihr alle Polpaare testen, ohne dass die Magnete zusammenstoßen?"
+                    ? !pair
+                      ? "Haltet Magnete von Elektronik und Magnetkarten fern. Lasst sie nicht zusammenschnappen."
+                      : "Wie könnt ihr alle Polpaare testen, ohne dass die Magnete zusammenstoßen?"
                     : "Legt die Bausteine zunächst lose auf den Tisch. Besprecht, wie sie zusammenpassen. Lasst die Stromquelle getrennt."}
                 </p>{" "}
                 {!mag && (
@@ -612,15 +641,34 @@ function Run({ x }: { x: Item }) {
             {step === 3 && (
               <>
                 <Meter id={id} step={step} />
+                {m.task && <p className="ask">{m.task}</p>}
                 <p>
                   Tragt eure echten Ergebnisse ein. Bei unklaren Beobachtungen
                   wiederholt den Vergleich und ergänzt eine Notiz.
                 </p>
                 {m.rows.map((r, i) => (
                   <div className="row" key={r}>
+                    {id === "ELS 1.7" && (i === 0 || i === 7) && (
+                      <strong style={{ gridColumn: "1/-1" }}>
+                        {i === 0
+                          ? "Teil 1 · Sieben Materialproben P3325-1A"
+                          : "Teil 2 · Fünf Vergleichsproben aus P3325-2A"}
+                      </strong>
+                    )}
                     <b>{r}</b>
-                    {mag && <Pair row={r} />}
-                    {choose("o" + i, [...m.choices, "unklar"], r)}
+                    {pair && <Pair row={r} />}
+                    {choose(
+                      "o" + i,
+                      [
+                        ...observationChoices(
+                          id,
+                          i,
+                          m.observations ?? m.choices,
+                        ),
+                        "unklar",
+                      ],
+                      r,
+                    )}
                     {u.map((z) => (
                       <label key={z}>
                         {z}
@@ -644,7 +692,7 @@ function Run({ x }: { x: Item }) {
                   "Welche Regel erkennt ihr? Vergleicht mit eurer Vermutung.",
                 )}
                 {id === "ELS 1.1" && <Circuit />}
-                {mag && (
+                {pair && (
                   <details>
                     <summary>
                       Fehlerdetektiv · Lea meint, zwei Nordpole ziehen sich an.
@@ -657,17 +705,23 @@ function Run({ x }: { x: Item }) {
                         : "Suche zwei einander zugewandte Nordpole.")}
                   </details>
                 )}
-                <h3>Ordnet die erwarteten Ergebnisse zu.</h3>
+                <h3>
+                  {id === "ELS 1.7"
+                    ? "Welche Stoffe können Strom leiten?"
+                    : m.quiz
+                      ? "Was steckt dahinter?"
+                      : "Ordnet die erwarteten Ergebnisse zu."}
+                </h3>
                 <details>
                   <summary>Tipp</summary>
                   {m.hint}
                 </details>
-                {m.rows.map((r, i) => {
+                {(m.quiz ?? m.rows).map((r, i) => {
                   const k = "q" + i;
                   return (
                     <div className="row" key={r}>
                       <b>{r}</b>
-                      {mag && <Pair row={r} />}
+                      {pair && <Pair row={r} />}
                       {choose(k, m.choices, r)}
                       <button
                         disabled={!d[k] || !!d["done" + k]}
@@ -706,7 +760,9 @@ function Run({ x }: { x: Item }) {
               <>
                 {check(
                   "clean",
-                  "Alles abgeschaltet, vollständig und eingeräumt",
+                  mag
+                    ? "Magnete und Zubehör vollständig eingeräumt"
+                    : "Alles abgeschaltet, vollständig und eingeräumt",
                 )}
                 <h3>Eine Abgabe für euer Team</h3>
                 <p>
@@ -773,7 +829,7 @@ function Run({ x }: { x: Item }) {
                   new Blob([
                     JSON.stringify({
                       id,
-                      version: 3,
+                      version: id === "ELS 1.7" ? 5 : 3,
                       d: { ...d, order: undefined },
                     }),
                   ]),
@@ -796,7 +852,7 @@ function Run({ x }: { x: Item }) {
                     if (!f || f.size > 500000) throw Error();
                     const v = JSON.parse(await f.text());
                     if (
-                      v.version !== 3 ||
+                      v.version !== (id === "ELS 1.7" ? 5 : 3) ||
                       v.id !== id ||
                       !Number.isInteger(+v.d.step) ||
                       +v.d.step < 0 ||
