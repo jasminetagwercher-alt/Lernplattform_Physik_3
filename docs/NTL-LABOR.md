@@ -33,3 +33,11 @@ Grundlage für die Bedienung ist die VOLTCRAFT-Bedienungsanleitung VC155, Bestel
 ELS 1.7 verwendet sieben Proben aus P3325-1A und fünf Vergleichsproben aus P3325-2A. Vorab nur je ein Stück Zn, Cu, Fe, Me und einen Kohlestab ausgeben. Bleiplatten bleiben bei der Lehrkraft. Die Glühlampe muss mit Kupfer als Kontrolle erkennbar leuchten. Helligkeit und fachliche Einordnung werden getrennt erfasst. Der alte Lernstand von ELS 1.7 ist wegen geänderter Zeilen getrennt.
 
 Die sechs neuen Magnetismus-Lernwege in experiments.ts sind eigene Unterrichtsvorschläge zu den NTL-Materiallisten. Vor dem Unterricht tatsächliche Polmarkierung, Sondenausrichtung und Funktion der Modellteile prüfen. Die Schrift enthält ein ergänztes Gleichspannungssymbol für die PDF-Ausgabe.
+
+## V6 · Magnetismus und Energiewandlung
+
+25 Lernwege zu 103 Originaleinträgen. Der zusätzliche Schulversuch 6.2 übernimmt das Materialfoto von ELS 6.2, hat eine eigene ID und untersucht die schaltbare Magnetwirkung. Die neuen Unterrichtsentwürfe stehen in fields.ts. Die Angaben zum Zeitbedarf sind Schätzungen. Relais und Motor vor der Stunde aufbauen und mechanisch prüfen. Beim Relais je zwei getrennte Versorgungen einplanen.
+
+MAS 1.5, 2.1, 3.4 sind Gruppenaufträge. Die Lehrkraft führt Elektromagnet, Relais, Motor und Transformator vor. Beim Transformator ist die rote Spule mit 1 600 Windungen als Eingang gewählt. Messgeräte am VC155 gemäß Herstelleranleitung im Wechselspannungsbereich 200 V~ für die hier verwendete Kleinspannung einstellen. Für ELS 8.1 und 8.2 ist kein Netzgerät vorgesehen. Der 2000m-V⎓-Bereich dient der qualitativen Anzeige langsamer Änderungen, nicht einer Effektivwertmessung. Wiederholungen und fehlende Anzeige dokumentieren. Eine unabhängige Prüfung der Materialien und Versuchsgrenzen am konkreten Schulgerät ist noch offen.
+
+Quellen sind die Materialblätter in catalog.json und die VC155-Anleitung, technische Daten zu Gleichspannung und Wechselspannung. Browserprüfung mit fiktiven Angaben und dem Messwertpaar 3 V und 1,5 V ist keine praktische Messung.

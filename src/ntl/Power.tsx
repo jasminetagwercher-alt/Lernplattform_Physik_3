@@ -1,3 +1,4 @@
+import { passive, settings, supplyNotes } from "./fields";
 import pics from "./images.json";
 const volts: Record<string, string> = {
   "ELS 1.1": "1,2 V",
@@ -31,8 +32,28 @@ const notes: Record<string, string> = {
     "Nur die Lehrkraft polt die abgeschaltete Spule um. Lasst die Spannung dabei ausgeschaltet.",
 };
 export const setting = (id: string) =>
-  volts[id] ? "⎓ DC · Gleichspannung · " + volts[id] : "";
+  settings[id] || (volts[id] ? "⎓ DC · Gleichspannung · " + volts[id] : "");
 export function Power({ id, full = false }: { id: string; full?: boolean }) {
+  if (settings[id])
+    return (
+      <section className="power">
+        <b>{settings[id]}</b>
+        {full && (
+          <>
+            <p>{supplyNotes[id]}</p>
+            {!passive(id) && (
+              <p>
+                {id === "ELS 6.4"
+                  ? "Zwei getrennte Geräte. P3910-1J nur für den Steuerkreis, die Lampe nutzt das eigene Anschlusspaar links."
+                  : id === "ELS 8.8"
+                    ? "P3910-1J nur am Eingang. Zwei AC-Leitungen, keine Polung. Den Ausgang ausschließlich mit dem Voltmeter verbinden."
+                    : "Ausgeschaltetes Netzgerät über zwei Leitungen an P3910-1J anschließen. Bei 0 V beginnen. Drehteile und Spule vor dem Einschalten kontrollieren."}
+              </p>
+            )}
+          </>
+        )}
+      </section>
+    );
   if (!volts[id]) return null;
   return (
     <section className="power">
@@ -73,7 +94,7 @@ export function Power({ id, full = false }: { id: string; full?: boolean }) {
   );
 }
 export function supplyParts(id: string, parts: string[]) {
-  if (!volts[id]) return parts;
+  if (passive(id) || (!volts[id] && !settings[id])) return parts;
   const gap = [
     "ELS 1.6",
     "ELS 1.7",
@@ -85,13 +106,27 @@ export function supplyParts(id: string, parts: string[]) {
   if (gap && !original.some((s) => s.startsWith("P3910-1B")))
     original.push("P3910-1B 2 Einzelanschlüsse für die separate Lücke");
   return [
-    "P3130-3M 1 Netzgerät inno",
+    id === "ELS 6.4"
+      ? "P3130-3M 2 Getrennte Netzgeräte inno"
+      : "P3130-3M 1 Netzgerät inno",
     "P3310-1S 1 Kabelsatz mit 6 Leitungen",
     "P3910-1J 1 Unterbrochene Leitung mit 2 Buchsen",
     ...original,
   ];
 }
 export function Conversion({ id }: { id: string }) {
+  if (settings[id])
+    return (
+      <p className="ask">
+        {passive(id)
+          ? "Die Leitungen führen nur zum Voltmeter."
+          : id === "ELS 6.4"
+            ? "Links ist der Lampenkreis, rechts der Steuerkreis. Verfolgt beide Wege getrennt."
+            : id === "ELS 8.8"
+              ? "Unsere Variante nutzt die rote Spule als Eingang und die blaue als Ausgang. Achtet auf die Spulenfarbe statt auf links und rechts."
+              : "Das Foto zeigt die NTL-Vorlage. Bei uns wird die Quelle über den unterbrochenen Baustein P3910-1J angeschlossen."}
+      </p>
+    );
   if (id.startsWith("MAS "))
     return (
       <p className="ask">

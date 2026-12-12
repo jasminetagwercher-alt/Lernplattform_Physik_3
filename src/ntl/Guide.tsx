@@ -1,3 +1,4 @@
+import { passive } from "./fields";
 import { useState } from "react";
 const paths = {
   idea: "M9 17h6M10 21h4M9 14C2 8 8 2 12 2s10 6 3 12M12 14v-4",
@@ -42,9 +43,19 @@ const photo = document.querySelector<HTMLMetaElement>(
   'meta[name="lab-meter"]',
 )?.content;
 function Instrument({ mode }: { mode: string }) {
-  const v = mode === "V",
+  const ac = mode === "AC",
+    pulse = mode === "pulse",
+    v = mode === "V" || ac || pulse,
     ma = mode === "mA";
-  const dial = v ? "20 bei V⎓" : ma ? "200m bei A⎓" : "10 bei A⎓";
+  const dial = ac
+    ? "200 bei V~"
+    : pulse
+      ? "2000m bei V⎓"
+      : v
+        ? "20 bei V⎓"
+        : ma
+          ? "200m bei A⎓"
+          : "10 bei A⎓";
   return (
     <div className="device">
       {photo ? (
@@ -58,8 +69,8 @@ function Instrument({ mode }: { mode: string }) {
         >
           <i
             style={{
-              left: v ? "75%" : ma ? "42%" : "36%",
-              top: v ? "42%" : ma ? "69%" : "65%",
+              left: ac ? "79%" : pulse ? "60%" : v ? "75%" : ma ? "42%" : "36%",
+              top: ac ? "71%" : pulse ? "37%" : v ? "42%" : ma ? "69%" : "65%",
             }}
           >
             1
@@ -67,7 +78,10 @@ function Instrument({ mode }: { mode: string }) {
           <span
             className="needle"
             style={{
-              transform: "rotate(" + (v ? 57 : ma ? 202 : 222) + "deg)",
+              transform:
+                "rotate(" +
+                (ac ? 123 : pulse ? 36 : v ? 57 : ma ? 202 : 222) +
+                "deg)",
             }}
           />
           <i style={{ left: "49.5%", top: "91%", background: "#121829" }}>2</i>
@@ -89,7 +103,11 @@ function Instrument({ mode }: { mode: string }) {
             <circle cx="90" cy="68" r="44" stroke="#92acca" fill="#19273b" />
             <path
               d="M90 68V26"
-              transform={"rotate(" + (v ? 55 : ma ? 200 : 220) + " 90 68)"}
+              transform={
+                "rotate(" +
+                (ac ? 123 : pulse ? 36 : v ? 55 : ma ? 200 : 220) +
+                " 90 68)"
+              }
               stroke="#ffda50"
               strokeWidth="7"
             />
@@ -97,8 +115,11 @@ function Instrument({ mode }: { mode: string }) {
               <text x="79" y="15">
                 OFF
               </text>
-              <text x="132" y="37">
-                20 V
+              <text
+                x={ac ? 123 : pulse ? 111 : 132}
+                y={ac ? 106 : pulse ? 23 : 37}
+              >
+                {ac ? "200 V~" : pulse ? "2000m" : "20 V"}
               </text>
               <text x="20" y="114">
                 10 A
@@ -127,7 +148,9 @@ function Instrument({ mode }: { mode: string }) {
           <li>
             Drehschalter auf <b>{dial}</b>.{" "}
             {v
-              ? "Oben rechts im Gleichspannungsbereich V⎓."
+              ? ac
+                ? "Rechts unten im Wechselspannungsbereich V~. 200 ist der Messbereich, nicht die angelegte Spannung."
+                : "Oben rechts im Gleichspannungsbereich V⎓."
               : "Unten im Gleichstrombereich A⎓."}
           </li>
           <li>
@@ -204,6 +227,35 @@ function Card({ type, id }: { type: string; id: string }) {
   );
 }
 export function Meter({ id, step }: { id: string; step: number }) {
+  if ((passive(id) || id === "ELS 8.8") && step >= 1 && step <= 3) {
+    const ac = id === "ELS 8.8";
+    return (
+      <section className="meterHelp">
+        <h3>
+          <Mark kind="meter" />
+          {ac ? 2 : 1} × VOLTCRAFT VC155
+        </h3>
+        {step === 1 ? (
+          <p>Holt pro Gerät zwei Messleitungen. Schalter auf OFF lassen.</p>
+        ) : (
+          <>
+            {step === 2 && <Instrument mode={ac ? "AC" : "pulse"} />}
+            <p>
+              {ac
+                ? "Beide Geräte auf 200 V~. Gerät 1 parallel zur roten Eingangsspule, Gerät 2 parallel zur blauen Ausgangsspule. Auf beiden Anzeigen Volt ablesen."
+                : "Nur an den Spulenenden messen. Im Bereich 2000m V⎓ beobachtet ihr kurze positive oder negative Ausschläge in mV. Das ist keine Messung des Wechselspannungs-Effektivwerts. Bei OL die Bewegung stoppen und die Lehrkraft holen."}
+            </p>
+            {!ac && (
+              <strong>
+                Kein sichtbarer Ausschlag? Wiederholt die Bewegung. Das Display
+                kann kurze Pulse verpassen. Protokolliert ehrlich, was ihr seht.
+              </strong>
+            )}
+          </>
+        )}
+      </section>
+    );
+  }
   const modes = plans[id];
   if (!modes || step < 1 || step > 3) return null;
   const v = modes[0] === "V";

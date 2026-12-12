@@ -1,15 +1,21 @@
+import { variant, sourceId, passive, settings } from "./fields";
 import { guided, Meter, Mark, phases } from "./Guide";
 import { Power, supplyParts, setting } from "./Power";
 import pictures from "./images.json";
 import { minutes } from "./Team";
 import { Circuit, Plot } from "./Visual";
 import { useState, useEffect } from "react";
-import catalog from "./catalog.json";
+import originals from "./catalog.json";
 import { modules, boxes, codes } from "./modules";
 import "./labor.css";
 import "./sun.css";
 import "./guide.css";
 import { Team, Timer, Gallery, Solution, draw, assignments } from "./Team";
+const base = originals.find((x) => x.id === "ELS 6.2")!;
+const catalog = [
+  ...originals,
+  { ...base, id: variant, title: "Elektromagnet · Variante zu ELS 6.2" },
+];
 type Item = (typeof catalog)[number];
 type Data = Record<string, string>;
 const url = new URL(location.href),
@@ -32,6 +38,14 @@ function read(k: string) {
   }
 }
 function pack(x: Item) {
+  if (["MAS 1.5", "MAS 2.1", "MAS 3.4"].includes(x.id)) {
+    const unused: Record<string, string[]> = {
+      "MAS 1.5": ["P3430-1C", "P3410-1N"],
+      "MAS 2.1": [],
+      "MAS 3.4": ["P3911-1L"],
+    };
+    return x.parts.filter((l) => !unused[x.id].includes(l.split(" ")[0]));
+  }
   return x.id === "MAS 1.1"
     ? ["P3410-1K   2 Rundstabmagnete · eigene Variante"]
     : supplyParts(x.id, x.parts).map((l) =>
@@ -102,7 +116,9 @@ function Library() {
     Math.min(
       ...[
         ...codes.map((c) => +v.needs.includes(c)),
-        ...(setting(v.id) ? [1, v.gear[1]] : v.gear),
+        ...(setting(v.id)
+          ? [passive(v.id) ? 0 : v.id === "ELS 6.4" ? 2 : 1, v.gear[1]]
+          : v.gear),
       ].map((n, i) =>
         n ? (amount(i) === "" ? NaN : Math.floor(+amount(i) / n)) : Infinity,
       ),
@@ -111,7 +127,7 @@ function Library() {
   const list = catalog.filter(
     (v) =>
       (!b || v.box === +b) &&
-      (mode === "Alle" || modules[v.id]) &&
+      (mode === "Alle" ? v.id !== variant : modules[v.id]) &&
       [v.id, v.title, modules[v.id]?.pages, modules[v.id]?.question, ...v.parts]
         .join(" ")
         .toLowerCase()
@@ -254,7 +270,7 @@ function Library() {
                     className="setup"
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    src={(pictures as Record<string, string>)[v.id]}
+                    src={(pictures as Record<string, string>)[sourceId(v.id)]}
                     alt={"NTL-Originalaufbau · " + v.title}
                   />
                 </button>
@@ -263,19 +279,24 @@ function Library() {
                     className="bigPhoto"
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    src={(pictures as Record<string, string>)[v.id]}
+                    src={(pictures as Record<string, string>)[sourceId(v.id)]}
                     alt={v.title}
                   />
                   <p>
                     {v.id} · NTL-Original{" "}
-                    {setting(v.id) ? "· Anschluss im Lernweg angepasst" : ""}
+                    {setting(v.id) && !passive(v.id)
+                      ? "· Anschluss im Lernweg angepasst"
+                      : ""}
                   </p>
                   <form method="dialog">
                     <button>Schließen</button>
                   </form>
                 </dialog>
                 <small>
-                  NTL-Original {setting(v.id) ? "· Anschluss angepasst" : ""}
+                  NTL-Original{" "}
+                  {setting(v.id) && !passive(v.id)
+                    ? "· Anschluss angepasst"
+                    : ""}
                 </small>
                 <h2>{m?.question || v.title}</h2>
                 {m && (
@@ -286,10 +307,14 @@ function Library() {
                       : "Selbst ausprobieren"}
                   </small>
                 )}
+                {settings[v.id] && !passive(v.id) && (
+                  <strong>Vorführung · Lehrkraft</strong>
+                )}
                 <Power id={v.id} />
                 <p>
                   {m
-                    ? "S. " + m.pages + " · 40 min + 10 min Reserve"
+                    ? (m.pages === "Vertiefung" ? m.pages : "S. " + m.pages) +
+                      " · 40 min + 10 min Reserve"
                     : "NTL-Katalog · Originalaufbau"}
                 </p>
                 {m && (
@@ -322,6 +347,7 @@ function Run({ x }: { x: Item }) {
       "ELS 1.3": ["V"],
       "ELS 1.6": ["mA"],
       "ELS 2.1.1": ["V", "mA"],
+      "ELS 8.8": ["Eingang (V)", "Ausgang (V)"],
     },
     u = units[id] || [];
   const profile = read("ntl-team");
@@ -390,7 +416,15 @@ function Run({ x }: { x: Item }) {
     );
   }
   const values = (i: number) =>
-    u.map((z) => (d[z + i] || "–") + " " + z).join(" / ");
+    u.map((z) => (d[z + i] || "–") + " " + z).join(" / ") +
+    (ratio(i) ? " · U2/U1 = " + ratio(i) : "");
+  function ratio(i: number) {
+    if (id !== "ELS 8.8") return "";
+    const [a, b] = u.map((z) => Number((d[z + i] || "x").replace(",", ".")));
+    return a > 0 && Number.isFinite(b)
+      ? (b / a).toFixed(2).replace(".", ",")
+      : "";
+  }
   const points = m.rows.reduce((s, _, i) => s + Number(d["doneq" + i] || 0), 0);
   const lines = [
     id + " · " + x.title,
@@ -399,9 +433,9 @@ function Run({ x }: { x: Item }) {
       group +
       "     " +
       new Date().toLocaleDateString("de-AT") +
-      "     Version 5",
+      "     Version 6",
     ...assignments(order).map((r) => r.title + " · " + r.name),
-    ...(setting(id) ? [setting(id) + " · P3130-3M"] : []),
+    ...(setting(id) ? [setting(id) + (passive(id) ? "" : " · P3130-3M")] : []),
     m.question,
     "#Unsere Vermutung",
     d.guess || "–",
@@ -450,7 +484,8 @@ function Run({ x }: { x: Item }) {
   return (
     <>
       <small>
-        {id}　 /　 S. {m.pages}　 /　 ERPROBUNG
+        {id}　 /　 {m.pages === "Vertiefung" ? m.pages : "S. " + m.pages}　 /　
+        ERPROBUNG
       </small>
       <h1>{m.question}</h1>
       {!key ? (
@@ -619,12 +654,17 @@ function Run({ x }: { x: Item }) {
                     ? !pair
                       ? "Haltet Magnete von Elektronik und Magnetkarten fern. Lasst sie nicht zusammenschnappen."
                       : "Wie könnt ihr alle Polpaare testen, ohne dass die Magnete zusammenstoßen?"
-                    : "Legt die Bausteine zunächst lose auf den Tisch. Besprecht, wie sie zusammenpassen. Lasst die Stromquelle getrennt."}
+                    : passive(id)
+                      ? "Vergleicht die Lage von Magnet und Spule mit der Vorlage. Ihr erzeugt die Spannung selbst."
+                      : "Legt die Bausteine zunächst lose auf den Tisch. Besprecht, wie sie zusammenpassen. Lasst die Stromquelle getrennt."}
                 </p>{" "}
                 {!mag && (
                   <p className="warn">
-                    Stopp · Die Lehrkraft prüft den Aufbau vor dem Einschalten.
-                    Bei Änderungen zuerst abschalten lassen.
+                    {passive(id)
+                      ? "Lasst die Lehrkraft den Aufbau vor der ersten Bewegung prüfen. Kein Netzgerät anschließen."
+                      : settings[id]
+                        ? "Vorführung · Nur die Lehrkraft schließt die Stromversorgung an, verändert den Aufbau und schaltet ein."
+                        : "Stopp · Die Lehrkraft prüft den Aufbau vor dem Einschalten. Bei Änderungen zuerst abschalten lassen."}
                   </p>
                 )}
                 <ol>
@@ -679,6 +719,7 @@ function Run({ x }: { x: Item }) {
                         />
                       </label>
                     ))}
+                    {ratio(i) && <strong>U2 / U1 = {ratio(i)}</strong>}
                   </div>
                 ))}
                 {id === "ELS 2.1.1" && <Plot data={d} />}

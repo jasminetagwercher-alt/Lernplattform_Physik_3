@@ -1,3 +1,4 @@
+import { sourceId } from "./fields";
 import { Mark, jobs, guided } from "./Guide";
 import { Conversion } from "./Power";
 export const minutes = [4, 4, 10, 10, 6, 6];
@@ -122,13 +123,13 @@ function Picture({ code, label }: { code: string; label: string }) {
   return failed ? (
     <span>
       Bild nicht geladen ·{" "}
-      <a target="_blank" rel="noreferrer" href={pictures[code]}>
+      <a target="_blank" rel="noreferrer" href={pictures[sourceId(code)]}>
         NTL öffnen
       </a>
     </span>
   ) : (
     <img
-      src={pictures[code]}
+      src={pictures[sourceId(code)]}
       alt={label}
       referrerPolicy="no-referrer"
       onError={() => fail(true)}

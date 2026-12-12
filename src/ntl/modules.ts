@@ -1,3 +1,4 @@
+import fields from "./fields";
 import { conductor, magnetic } from "./experiments";
 export const boxes = ["Elektrik 1", "Magnetismus", "Elektromagnetismus"];
 export const codes = ["P9901-4D", "P9902-5M", "P9902-5P"];
@@ -176,3 +177,5 @@ observation(
   "Mit der Stromrichtung kehren sich die Magnetpole der Spule um.",
   "Wie lässt sich der ursprüngliche Pol wiederherstellen?",
 );
+
+Object.assign(modules, fields);

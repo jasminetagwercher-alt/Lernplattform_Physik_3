@@ -10,6 +10,8 @@ console.log(
   `Content validation passed: ${learningUnits.length} unit(s), ${taskCount} task(s).`,
 );
 
+import { sourceId } from "../src/ntl/fields";
+import photos from "../src/ntl/images.json";
 import catalog from "../src/ntl/catalog.json";
 import { modules, codes } from "../src/ntl/modules";
 const ids = new Set(catalog.map((x) => x.id));
@@ -26,7 +28,8 @@ for (const x of catalog) {
 }
 for (const [id, m] of Object.entries(modules)) {
   if (
-    !ids.has(id) ||
+    !ids.has(sourceId(id)) ||
+    !Object.hasOwn(photos, sourceId(id)) ||
     (m.quiz ?? m.rows).length !== m.answers.length ||
     m.answers.some((i) => !m.choices[i])
   )
