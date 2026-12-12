@@ -21,3 +21,9 @@ Für zentrale Abgaben vorab schulischen Betreiber, Authentifizierung, Datenschut
 Alle neun elektrischen Lernwege nutzen das P3130-3M, den P3910-1J und einen Leitungssatz. Die Materialplanung rechnet je Gruppe ein Netzgerät. Die Herstellerlisten und Fotos bleiben als Originale erhalten. Für die neuen Varianten den Aufbau vor Ort prüfen, insbesondere die getrennten Anschlüsse an Mess- und Prüflücken. ELS 1.1, 1.3, 1.6 und 1.7 übernehmen 1,2 V DC von der früheren Quelle. Für ELS 2.1.1 sind 1, 2 und 3 V als didaktische Auswahl innerhalb des Herstellerbereichs vorgesehen. Nur nach Prüfung des realen Lastwiderstands verwenden. ELS 2.6 und 2.9 verwenden 6 V DC, ELS 6.1 3 V DC und ELS 6.2 9 V DC. Die übrigen Katalogeinträge bleiben unveränderte Herstellerreferenzen.
 
 Die Abschnittszeiten ersetzen den Gesamtcountdown. Die Zuteilung wird beim ersten Start eines Versuchs gespeichert und beim Fortsetzen wiederverwendet. V3 trennt wegen der Materialänderungen die Versuchsdaten von älteren Ständen.
+
+## V4 · Aufbau und Messgerät
+
+Acht Lernwege zeigen die NTL-Vorlage sofort. MAS 1.1 und ELS 1.1 behalten eine aufrufbare Lösung. Die farbigen Symbole in Guide.tsx verbinden Rollen und Stationen. Die öffentliche Oberfläche nutzt eine schematische VC155-Anzeige. Die lokale Einzelfassung ergänzt das bereitgestellte Foto über das Meta-Element lab-meter. Die gelbe Markierung stellt die gewünschte Schalterstellung dar.
+
+Grundlage für die Bedienung ist die VOLTCRAFT-Bedienungsanleitung VC155, Bestellnummer 124456, Abschnitte Gleichspannungs- und Gleichstrommessung. Für den 10-A-Anschluss gilt in der Übung der strengere Gehäuseaufdruck. ELS 2.1.1 und ELS 6.1 bleiben Vorführungen. Der Strommessbereich 200m ist nur nach Prüfung des maximalen Stroms einschließlich Einschaltspitze vorgesehen.

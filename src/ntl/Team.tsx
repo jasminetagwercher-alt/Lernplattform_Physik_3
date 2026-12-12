@@ -1,3 +1,4 @@
+import { Mark, jobs, guided } from "./Guide";
 import { Conversion } from "./Power";
 export const minutes = [4, 4, 10, 10, 6, 6];
 import { useEffect, useState } from "react";
@@ -54,9 +55,12 @@ export function Team({ order }: { order: string }) {
   return (
     <section>
       <div className="jobs">
-        {assignments(order).map(({ title, name, text }) => (
+        {assignments(order).map(({ title, name, text }, i) => (
           <div key={title}>
-            <small>{title}</small>
+            <small>
+              <Mark kind={jobs[i]} />
+              {title}
+            </small>
             <b>{name}</b>
             {text}
           </div>
@@ -79,6 +83,7 @@ export function Timer({ d, set }: { d: Data; set: (v: Data) => void }) {
     remaining = Math.max(0, limit - elapsed);
   return (
     <aside className="clock">
+      <Mark kind="time" />
       <b>
         {remaining
           ? Math.floor(remaining / 60) +
@@ -193,6 +198,35 @@ export function Gallery({
 }
 export function Solution({ id }: { id: string }) {
   const [open, O] = useState(false);
+  if (guided(id))
+    return (
+      <div className="solution guided">
+        <h3>
+          <Mark kind="tool" /> So sieht der Aufbau aus
+        </h3>
+        <div className="compare">
+          <button
+            aria-label="Aufbau vergrößern"
+            onClick={(e) =>
+              (
+                e.currentTarget.nextElementSibling as HTMLDialogElement
+              ).showModal()
+            }
+          >
+            <Picture code={id} label="NTL-Aufbau" />
+            <span>Bild vergrößern ↗</span>
+          </button>
+          <dialog>
+            <Picture code={id} label="NTL-Aufbau groß" />
+            <Conversion id={id} />
+            <form method="dialog">
+              <button>Schließen</button>
+            </form>
+          </dialog>
+          <Conversion id={id} />
+        </div>
+      </div>
+    );
   return (
     <div className="solution">
       <button aria-expanded={open} onClick={() => O(!open)}>

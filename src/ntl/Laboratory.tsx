@@ -1,3 +1,4 @@
+import { guided, Meter, Mark, phases } from "./Guide";
 import { Power, supplyParts, setting } from "./Power";
 import pictures from "./images.json";
 import { minutes } from "./Team";
@@ -7,6 +8,7 @@ import catalog from "./catalog.json";
 import { modules, boxes, codes } from "./modules";
 import "./labor.css";
 import "./sun.css";
+import "./guide.css";
 import { Team, Timer, Gallery, Solution, draw, assignments } from "./Team";
 type Item = (typeof catalog)[number];
 type Data = Record<string, string>;
@@ -266,6 +268,14 @@ function Library() {
                   NTL-Original {setting(v.id) ? "· Anschluss angepasst" : ""}
                 </small>
                 <h2>{m?.question || v.title}</h2>
+                {m && (
+                  <small className="guideType">
+                    <Mark kind={guided(v.id) ? "tool" : "idea"} />
+                    {guided(v.id)
+                      ? "Aufbau mit Vorlage"
+                      : "Selbst ausprobieren"}
+                  </small>
+                )}
                 <Power id={v.id} />
                 <p>
                   {m
@@ -526,6 +536,7 @@ function Run({ x }: { x: Item }) {
                 aria-current={step === i ? "step" : undefined}
                 onClick={() => go(i)}
               >
+                <Mark kind={phases[i]} />
                 {i + 1} {t}
               </button>
             ))}
@@ -534,7 +545,11 @@ function Run({ x }: { x: Item }) {
             <small>
               STATION {step + 1} / 6　 ·　 {minutes[step]} MIN
             </small>
-            <h2>{tabs[step]}</h2>
+            <h2>
+              <Mark kind={phases[step]} />
+              {tabs[step]}
+            </h2>
+            {step === 2 && guided(id) && <Solution id={id} />}
             {step >= 1 && step <= 3 && <Power id={id} full={step === 2} />}
             {step === 0 && (
               <>
@@ -553,15 +568,7 @@ function Run({ x }: { x: Item }) {
               <>
                 <p>Findet die Bauteile in eurer Box.</p>
                 <Gallery parts={pack(x)} d={d} set={set} />
-                {x.gear.map(
-                  (n, i) =>
-                    n > 0 &&
-                    (i !== 0 || !setting(x.id)) && (
-                      <p key={i}>
-                        Zusätzlich am Lehrertisch · {n} × {labels[i + 3]}
-                      </p>
-                    ),
-                )}
+                <Meter id={id} step={step} />
                 {id === "ELS 1.7" && (
                   <p>
                     Zusätzlich Kupferdraht und trockene Kunststoffprobe holen.
@@ -575,7 +582,11 @@ function Run({ x }: { x: Item }) {
             )}
             {step === 2 && (
               <>
-                <h3>Erst tüfteln, dann vergleichen</h3>
+                <h3>
+                  {guided(id)
+                    ? "Schritt für Schritt mit der Vorlage"
+                    : "Erst tüfteln, dann vergleichen"}
+                </h3>
                 <p>
                   {mag
                     ? "Wie könnt ihr alle Polpaare testen, ohne dass die Magnete zusammenstoßen?"
@@ -592,13 +603,15 @@ function Run({ x }: { x: Item }) {
                     <li key={s}>{s}</li>
                   ))}
                 </ol>
-                <Solution id={id} />
+                {!guided(id) && <Solution id={id} />}
+                <Meter id={id} step={step} />
                 {!mag &&
                   check("ready", "Aufbau mit der Lehrkraft geprüft")}{" "}
               </>
             )}
             {step === 3 && (
               <>
+                <Meter id={id} step={step} />
                 <p>
                   Tragt eure echten Ergebnisse ein. Bei unklaren Beobachtungen
                   wiederholt den Vergleich und ergänzt eine Notiz.
