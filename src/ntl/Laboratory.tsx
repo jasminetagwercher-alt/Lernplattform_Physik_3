@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import catalog from "./catalog.json";
 import { modules, boxes, codes } from "./modules";
 import "./labor.css";
+import { Team, Timer, Gallery, Solution, draw, assignments } from "./Team";
 type Item = (typeof catalog)[number];
 type Data = Record<string, string>;
 const url = new URL(location.href),
@@ -48,9 +49,12 @@ function Parts({ x }: { x: Item }) {
           <li>Kupferdraht und trockene Kunststoffprobe</li>
         )}
       </ul>
-      <a href={x.url} target="_blank" rel="noreferrer">
-        NTL · Aufbaufoto und Teileliste ↗
-      </a>
+      <details>
+        <summary>Auflösung für die Vorbereitung</summary>
+        <a href={x.url} target="_blank" rel="noreferrer">
+          NTL-Materialblatt mit Aufbau ↗
+        </a>
+      </details>{" "}
     </>
   );
 }
@@ -58,7 +62,7 @@ export default function Laboratory() {
   return (
     <main className="ntl">
       <header>
-        <a href="?">Φ Physik 3</a>
+        <a href="?home">Φ Physik 3</a>
         <a href="?labor">Versuchsbibliothek</a>
         <a
           href="https://classroom.google.com/"
@@ -247,14 +251,19 @@ function Run({ x }: { x: Item }) {
       "ELS 2.1.1": ["V", "mA"],
     },
     u = units[id] || [];
-  const [group, G] = useState(""),
-    [cls, C] = useState(""),
+  const profile = read("ntl-team");
+  const [group, G] = useState(profile.group || ""),
+    [cls, C] = useState(profile.cls || ""),
+    [names, T] = useState(profile.names || ""),
     [key, K] = useState(""),
     [d, D] = useState<Data>({}),
-    [code, A] = useState(""),
-    [answer, F] = useState(""),
     [note, N] = useState(""),
     [saved, H] = useState(true);
+  const members = names
+    .split(/[,;\n]/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const order = d.order || members.join("|");
   const step = +d.step || 0;
   function set(a: Data) {
     D((prev) => ({ ...prev, ...a }));
@@ -315,15 +324,14 @@ function Run({ x }: { x: Item }) {
     cls +
       " / " +
       group +
-      " / " +
-      code +
       "     " +
       new Date().toLocaleDateString("de-AT") +
-      "     Version 1",
+      "     Version 2",
+    ...assignments(order).map((r) => r.title + " · " + r.name),
     m.question,
     "#Unsere Vermutung",
     d.guess || "–",
-    "Aufbau geprüft: " + (d.ready || "offen"),
+    mag ? "Aufbau in der Gruppe" : "Aufbau geprüft: " + (d.ready || "offen"),
     "#Beobachtungen",
     ...m.rows.map((r, i) => r + " · " + (d["o" + i] || "–") + " " + values(i)),
     d.notes || "",
@@ -338,26 +346,26 @@ function Run({ x }: { x: Item }) {
         " · zuletzt: " +
         (d["q" + i] || "–"),
     ),
-    "#Einzelcheck · zur Durchsicht",
+    "#Gemeinsame Antwort",
     m.transfer,
-    answer,
+    d.answer || "–",
     d.extra || "",
   ];
-  const valid = (s: string) => /^[a-zA-Z0-9_-]{1,14}$/.test(s);
+  const valid = (s: string) => /^[a-zA-Z0-9_ -]{1,20}$/.test(s) && !!s.trim();
   const missing = [
     !d.guess?.trim(),
-    !d.parts,
-    !d.ready,
+    pack(x).some((_, i) => !d["piece" + i]),
+    !mag && !d.ready,
     m.rows.some(
       (_, i) =>
         !d["o" + i] ||
         u.some((z) => !/^[-+]?\d+([.,]\d+)?$/.test(d[z + i] || "")),
     ),
     !d.conclusion?.trim() || m.rows.some((_, i) => !d["doneq" + i]),
-    !d.clean || !valid(code) || !answer.trim(),
+    !d.clean || !d.answer?.trim(),
   ];
   function go(n: number) {
-    if (n === 3 && !d.ready) {
+    if (n === 3 && !mag && !d.ready) {
       alert("Bitte zuerst den Aufbau mit der Lehrkraft prüfen.");
       return;
     }
@@ -372,12 +380,12 @@ function Run({ x }: { x: Item }) {
       <h1>{m.question}</h1>
       {!key ? (
         <article>
-          <h2>Heute im Labor</h2>
+          <h2>Wer forscht heute mit?</h2>
           <p>
-            Verwendet nur Kürzel aus Buchstaben und Zahlen. Eure Gruppendaten
-            bleiben in diesem Browser. Auf gemeinsam genutzten Geräten nach
-            Abschluss löschen.
-          </p>
+            Gebt 2 bis 6 unterschiedliche Vornamen oder Kürzel ein. Wir losen
+            die Aufgaben aus. Eure Angaben bleiben in diesem Browser, bis ihr
+            sie löscht.
+          </p>{" "}
           <div className="grid">
             <label>
               Klasse
@@ -396,16 +404,60 @@ function Run({ x }: { x: Item }) {
               />
             </label>
           </div>
+          <label>
+            Team · 2 bis 6 Personen, durch Kommas getrennt
+            <input
+              placeholder="Mia, Sam, Ali, Jo"
+              value={names}
+              maxLength={130}
+              onChange={(e) => T(e.target.value)}
+            />
+          </label>
           <button
             className="go"
-            disabled={!valid(cls) || !valid(group)}
+            disabled={
+              !valid(cls) ||
+              !valid(group) ||
+              members.length < 2 ||
+              members.length > 6 ||
+              names.includes("|") ||
+              new Set(members).size !== members.length
+            }
             onClick={() => {
-              const k = ["ntl-v1", id, cls, group].join("/");
-              D({ step: "0", ...read(k) });
+              const k = ["ntl-v2", id, cls, group].join("/"),
+                prev = read(k);
+              const same =
+                prev.order?.split("|").sort().join("|") ===
+                [...members].sort().join("|");
+              if (
+                prev.order &&
+                !same &&
+                !confirm(
+                  "Andere Besetzung. Den bisherigen Versuch dieser Gruppe neu beginnen?",
+                )
+              )
+                return;
+              try {
+                localStorage.setItem(
+                  "ntl-team",
+                  JSON.stringify({ names, cls, group }),
+                );
+              } catch {
+                H(false);
+              }
+              D(
+                same
+                  ? prev
+                  : {
+                      step: "0",
+                      start: String(Date.now()),
+                      order: draw(members),
+                    },
+              );
               K(k);
             }}
           >
-            Starten oder fortsetzen →
+            Rollen auslosen oder fortsetzen →
           </button>
         </article>
       ) : (
@@ -416,6 +468,12 @@ function Run({ x }: { x: Item }) {
               ? "Gruppenstand lokal gespeichert"
               : "Speicherfehler – Stand exportieren!"}{" "}
           </p>
+          <Timer d={d} set={set} />
+          <details key={key} open={step === 0}>
+            <summary>Eure Rollen · {members.join(" · ")}</summary>
+            <Team order={order} again={() => set({ order: draw(members) })} />
+          </details>
+          <button onClick={() => K("")}>Team ändern</button>
           <nav>
             {tabs.map((t, i) => (
               <button
@@ -438,25 +496,44 @@ function Run({ x }: { x: Item }) {
                   Besprecht eure Ideen, bevor ihr ausprobiert. Für die Vermutung
                   gibt es keinen Punkteabzug.
                 </p>
-                {field("guess", "Wir vermuten …")}
+                <h3 className="ask">{m.question}</h3>
+                {field(
+                  "guess",
+                  "Beantwortet diese Frage gemeinsam. Wir vermuten, dass …",
+                )}
               </>
             )}
             {step === 1 && (
               <>
-                <p>
-                  Verteilt Aufbau, Beobachtung, Protokoll und Material. Zu dritt
-                  übernimmt eine Person Aufbau und Material. Wechselt beim
-                  nächsten Versuch.
-                </p>
-                <Parts x={x} />
-                {check("parts", "Material abgeglichen")}
+                <p>Findet die Bauteile in eurer Box.</p>
+                <Gallery parts={pack(x)} d={d} set={set} />
+                {x.gear.map(
+                  (n, i) =>
+                    n > 0 && (
+                      <p key={i}>
+                        Zusätzlich am Lehrertisch · {n} × {labels[i + 3]}
+                      </p>
+                    ),
+                )}
+                {id === "ELS 1.7" && (
+                  <p>
+                    Zusätzlich Kupferdraht und trockene Kunststoffprobe holen.
+                  </p>
+                )}
+                <strong>
+                  {pack(x).filter((_, i) => d["piece" + i]).length} von{" "}
+                  {pack(x).length} Materialkarten abgehakt
+                </strong>
               </>
             )}
             {step === 2 && (
               <>
-                <a href={x.url} target="_blank" rel="noreferrer">
-                  Aufbaufoto bei NTL öffnen ↗
-                </a>
+                <h3>Erst tüfteln, dann vergleichen</h3>
+                <p>
+                  {mag
+                    ? "Wie könnt ihr alle Polpaare testen, ohne dass die Magnete zusammenstoßen?"
+                    : "Legt die Bausteine zunächst lose auf den Tisch. Besprecht, wie sie zusammenpassen. Lasst die Stromquelle getrennt."}
+                </p>{" "}
                 {!mag && (
                   <p className="warn">
                     Stopp · Die Lehrkraft prüft den Aufbau vor dem Einschalten.
@@ -468,8 +545,9 @@ function Run({ x }: { x: Item }) {
                     <li key={s}>{s}</li>
                   ))}
                 </ol>
-                {mag && <Pair row="N / S" />}
-                {check("ready", "Aufbau mit der Lehrkraft geprüft")}
+                <Solution id={id} />
+                {!mag &&
+                  check("ready", "Aufbau mit der Lehrkraft geprüft")}{" "}
               </>
             )}
             {step === 3 && (
@@ -570,31 +648,12 @@ function Run({ x }: { x: Item }) {
                   "clean",
                   "Alles abgeschaltet, vollständig und eingeräumt",
                 )}
-                <h3>Einzelcheck</h3>
+                <h3>Eine Abgabe für euer Team</h3>
                 <p>
-                  Jede Person erstellt ein eigenes PDF. Die Einzelantwort bleibt
-                  nur bis zum Wechsel oder Neuladen erhalten.
+                  Einigt euch auf eine Antwort. Die Person mit der Rolle
+                  Protokoll gibt eure gemeinsame PDF in Classroom ab.
                 </p>
-                <label>
-                  Persönliches Kürzel
-                  <input
-                    value={code}
-                    onChange={(e) => {
-                      A(e.target.value);
-                      N("");
-                    }}
-                  />
-                </label>
-                <label>
-                  {m.transfer}
-                  <textarea
-                    value={answer}
-                    onChange={(e) => {
-                      F(e.target.value);
-                      N("");
-                    }}
-                  />
-                </label>
+                {field("answer", m.transfer)}{" "}
                 <details>
                   <summary>Protokoll ansehen</summary>
                   {lines.map((l, i) => (
@@ -615,8 +674,10 @@ function Run({ x }: { x: Item }) {
                         await import("./report")
                       ).report(
                         lines,
-                        [cls, id.replace(" ", "-"), group, code].join("_"),
+                        [cls, id.replace(" ", "-"), group].join("_"),
                       );
+                      if (!d.paused)
+                        D((prev) => ({ ...prev, paused: String(Date.now()) }));
                       N(
                         "PDF erstellt. Download prüfen und in Classroom abgeben.",
                       );
@@ -627,17 +688,8 @@ function Run({ x }: { x: Item }) {
                     }
                   }}
                 >
-                  PDF erstellen
+                  Gruppen-PDF erstellen
                 </button>{" "}
-                <button
-                  onClick={() => {
-                    A("");
-                    F("");
-                    N("");
-                  }}
-                >
-                  Person wechseln
-                </button>
                 <p role="status">{note}</p>
               </>
             )}
@@ -658,7 +710,13 @@ function Run({ x }: { x: Item }) {
               onClick={() => {
                 const a = document.createElement("a");
                 a.href = URL.createObjectURL(
-                  new Blob([JSON.stringify({ id, version: 1, d })]),
+                  new Blob([
+                    JSON.stringify({
+                      id,
+                      version: 1,
+                      d: { ...d, order: undefined },
+                    }),
+                  ]),
                 );
                 a.download = "Gruppenstand.json";
                 a.click();
@@ -687,9 +745,12 @@ function Run({ x }: { x: Item }) {
                     )
                       throw Error();
                     if (confirm("Gruppenstand ersetzen?")) {
-                      D(v.d);
-                      A("");
-                      F("");
+                      D({
+                        ...v.d,
+                        order,
+                        start: String(Date.now()),
+                        paused: "",
+                      });
                       N("");
                     }
                   } catch {
@@ -700,13 +761,23 @@ function Run({ x }: { x: Item }) {
             </label>
             <button
               onClick={() => {
-                if (confirm("Diesen Gruppenstand löschen?")) {
-                  localStorage.removeItem(key);
+                if (
+                  confirm(
+                    "Alle lokalen Versuche für diese Klasse und Gruppe sowie die gemerkten Teamangaben löschen?",
+                  )
+                ) {
+                  for (const k of Object.keys(localStorage))
+                    if (
+                      k.startsWith("ntl-v2/") &&
+                      k.endsWith("/" + cls + "/" + group)
+                    )
+                      localStorage.removeItem(k);
+                  localStorage.removeItem("ntl-team");
                   location.reload();
                 }
               }}
             >
-              Löschen
+              Team und seine Versuche löschen
             </button>
           </details>
         </>

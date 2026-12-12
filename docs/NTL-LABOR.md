@@ -12,6 +12,6 @@ Zuordnung anhand Kapitel 3, insbesondere S. 44–45, 60–65 und Kompetenz P3-KO
 
 ## Grenzen
 
-Die lokale Fassung ist ein Übungsangebot. Gruppenstände sind am Gerät zugänglich, exportierbar und veränderbar. Keine Namen oder vertraulichen Angaben eingeben. JSON enthält Gruppenangaben zum Versuch und Antworten ohne Einzelcheck. Pro Person PDF erstellen und in Classroom übergeben. Nach Abschluss löschen. Ohne Netz sind externe NTL-Blätter nicht verfügbar.
+Die lokale Fassung ist ein Übungsangebot. Gruppenstände sind am Gerät zugänglich, exportierbar und veränderbar. Vornamen oder Kürzel verwenden. Keine vertraulichen Angaben eingeben. Die letzte Gruppe wird im Browser vorgemerkt. JSON enthält Gruppenangaben zum Versuch und Antworten ohne Einzelcheck. Ein PDF pro Gruppe mit Rollen und gemeinsamer Antwort erstellen und in Classroom übergeben. Nach Abschluss löschen. Ohne Netz sind externe NTL-Blätter nicht verfügbar. Auf GitHub verweisen die Materialkarten und die erst auf Wunsch angezeigten Lösungen auf die externen Produkt- und Aufbaufotos von NTL. Die 40-Minuten-Uhr ist pausierbar. Der Magnetversuch benötigt keine Freigabebestätigung.
 
 Für zentrale Abgaben vorab schulischen Betreiber, Authentifizierung, Datenschutz, Aufbewahrung und Zuständigkeit festlegen. Danach getrennte Rollen, serverseitig kontrollierte Klassen- und Gruppenzugehörigkeit, versionierte Eingänge, Wiederholschutz und Löschung mit Testkonten prüfen. Keine echten Schülerdaten in Git. Aktuell kein Backend.

@@ -18,7 +18,7 @@ export const modules: Record<string, Module> = {
     pages: "60–63",
     question: "Ziehen sich zwei Magnete immer an?",
     steps: [
-      "Nimm zwei Rundstabmagnete aus der Box. Prüfe mit der Lehrkraft die Markierung der Pole. Halte Abstand zu Elektronik und Magnetkarten.",
+      "Nimm zwei Rundstabmagnete aus der Box. Sucht die Polmarkierungen. Fragt nach, wenn sie unklar sind. Halte Abstand zu Elektronik und Magnetkarten.",
       "Lege beide Magnete auf eine freie Fläche. Halte sie fest und richte die markierten Enden zueinander aus.",
       "Nähere die Enden langsam an, ohne sie zusammenschnappen zu lassen. Drehe für jede Zeile den passenden Magneten um.",
     ],
@@ -36,8 +36,8 @@ export const modules: Record<string, Module> = {
     pages: "44–45",
     question: "Wann leuchtet die Lampe?",
     steps: [
-      "Vergleiche das Schaltbild mit dem NTL-Aufbau. Lege Schalter, Lampe und Leitungsbausteine bei entnommener Quelle aus.",
-      "Baue den Weg nach Vorlage. Lass den Schalter offen und die Quelle von der Lehrkraft kontrollieren und einsetzen.",
+      "Lege Schalter, Lampe und Leitungsbausteine bei entnommener Quelle aus.",
+      "Plant einen Weg durch die Lampe und den Schalter zurück zur Quelle. Lass den Schalter offen und die Quelle von der Lehrkraft kontrollieren und einsetzen.",
       "Vergleiche nach Freigabe beide Schalterstellungen. Öffne den Schalter danach wieder.",
     ],
     rows: ["Schalter offen", "Schalter geschlossen"],
@@ -93,7 +93,7 @@ function observation(
     pages: pages[id],
     question,
     steps: [
-      "Ordne die Teile anhand der Packliste und des verlinkten Aufbaufotos. Die Lehrkraft bereitet die Schaltung vor und prüft die Messgeräte.",
+      "Ordne die Teile nach ihrer Funktion. Überlege, wo der Strom fließen könnte. Die Lehrkraft bereitet die Schaltung vor und prüft die Messgeräte.",
       "Lass den Aufbau unverändert. Nur die Lehrkraft schaltet und verändert ihn.",
       action,
     ],

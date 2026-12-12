@@ -1,0 +1,254 @@
+@media screen {
+  body:has(.ntl) {
+    background: #f4f8ff;
+    color: #142a51;
+  }
+  .ntl {
+    --ink: #172651;
+    --accent: #5031ce;
+    color: var(--ink);
+    font-family: "Trebuchet MS", system-ui, sans-serif;
+  }
+  .ntl header {
+    border-color: #ccd7ee;
+    margin-bottom: 20px;
+  }
+  .ntl header a {
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .ntl a,
+  .ntl small,
+  .ntl strong {
+    color: #4430ae;
+  }
+  .ntl small {
+    font-weight: 800;
+    letter-spacing: 0.045em;
+  }
+  .ntl .intro {
+    background:
+      radial-gradient(
+        circle at 88% 50%,
+        #ff607e 0 15px,
+        transparent 16px 51px,
+        #192853 52px 54px,
+        transparent 55px 85px,
+        #192853 86px 88px,
+        transparent 89px
+      ),
+      linear-gradient(110deg, #ffdf52, #ffbf40);
+    box-shadow: 0 6px 0 #f6a733;
+  }
+  .ntl .intro h1 {
+    font-size: clamp(34px, 6vw, 66px);
+    margin-bottom: 6px;
+  }
+  .ntl .intro small {
+    color: #172651;
+  }
+  .ntl article,
+  .ntl details {
+    background: white;
+    border-color: #dbe4fa;
+    box-shadow: 0 5px 16px #203b7810;
+  }
+  .ntl summary {
+    font-weight: bold;
+    color: #3e32a6;
+  }
+  .ntl button,
+  .ntl input:not([type="checkbox"]),
+  .ntl select,
+  .ntl textarea {
+    background: #f6f7ff;
+    border: 1px solid #c5cfee;
+    color: var(--ink);
+  }
+  .ntl button {
+    font-weight: 700;
+  }
+  .ntl button.go,
+  .ntl a.go,
+  .ntl button[aria-current] {
+    background: #5335dd;
+    color: white;
+    border: 0;
+    box-shadow: 0 4px 0 #3621aa;
+  }
+  .ntl nav {
+    margin-top: 16px;
+  }
+  .ntl nav button {
+    flex: auto;
+    background: white;
+  }
+  .ntl nav button[aria-current] {
+    background: #5031ce;
+  }
+  .ntl .row {
+    border-color: #d9e3f7;
+  }
+  .ntl .warn,
+  .ntl .ask {
+    padding: 16px 20px;
+    background: #ffedaf;
+    border-radius: 14px;
+    color: #663900;
+  }
+  .ntl .ask {
+    background: #d4f9ef;
+    color: #07534c;
+    font-size: 1.35rem;
+  }
+  .ntl .clock {
+    position: sticky;
+    top: 6px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: white;
+    border-radius: 16px;
+    padding: 10px 14px;
+    box-shadow: 0 4px 20px #2c368322;
+    font-variant-numeric: tabular-nums;
+  }
+  .ntl .clock b {
+    font-size: 1.35rem;
+  }
+  .ntl .clock div {
+    flex: 1;
+  }
+  .ntl progress {
+    accent-color: #00ae91;
+    width: 100%;
+    height: 17px;
+    display: block;
+  }
+  .ntl .jobs,
+  .ntl .pieces {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .ntl .jobs div,
+  .ntl .pieces section {
+    border-radius: 16px;
+    padding: 15px;
+    background: #e1dbff;
+  }
+  .ntl .jobs div:nth-child(2) {
+    background: #cefaec;
+  }
+  .ntl .jobs div:nth-child(3) {
+    background: #ffe9a1;
+  }
+  .ntl .jobs div:nth-child(4) {
+    background: #ffdae7;
+  }
+  .ntl .jobs b {
+    display: block;
+    font-size: 1.35rem;
+    margin: 5px 0;
+  }
+  .ntl .pieces section {
+    background: white;
+    border: 2px solid #dee5fa;
+  }
+  .ntl .pieces section.found {
+    background: #dbfff1;
+    border-color: #08ac88;
+  }
+  .ntl .pieces button {
+    width: 100%;
+    background: white;
+    border: none;
+    cursor: zoom-in;
+    padding: 0;
+  }
+  .ntl .pieces label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  .ntl .pieces input {
+    flex-shrink: 0;
+  }
+  .ntl .pieces img {
+    width: 100%;
+    height: 154px;
+    object-fit: contain;
+  }
+  .ntl dialog {
+    border: 0;
+    border-radius: 20px;
+    max-width: 90vw;
+  }
+  .ntl dialog::backdrop {
+    background: #13214ab0;
+  }
+  .ntl dialog img,
+  .ntl .solution img,
+  .ntl .solution svg {
+    display: block;
+    max-height: 62vh;
+    max-width: 100%;
+    margin: 12px auto;
+  }
+  .ntl .solution button {
+    background: #ffe075;
+    border: 0;
+  }
+  .ntl .solution svg {
+    width: 420px;
+  }
+  .ntl .cards article {
+    border-top-width: 7px;
+  }
+  .ntl article.box1 {
+    border-top-color: #ff658a;
+  }
+  .ntl article.box2 {
+    border-top-color: #00bc99;
+  }
+  .ntl article svg:not(.solution svg) {
+    background: #183255;
+    border-radius: 16px;
+  }
+  .ntl :focus-visible {
+    outline: 3px solid #fa5c36;
+  }
+  @media (max-width: 720px) {
+    .ntl .intro {
+      background: #ffdb58;
+    }
+    .ntl .clock {
+      gap: 7px;
+    }
+    .ntl .clock small {
+      font-size: 11px;
+    }
+    .ntl .jobs,
+    .ntl .pieces {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .ntl .jobs div,
+    .ntl .pieces section {
+      padding: 8px;
+      font-size: 0.88rem;
+    }
+    .ntl .pieces img {
+      height: 105px;
+    }
+    .ntl .pieces label {
+      flex-wrap: wrap;
+    }
+    .ntl .pieces input[type="checkbox"] {
+      min-height: 23px;
+    }
+  }
+}
