@@ -12,6 +12,12 @@ Zuordnung anhand Kapitel 3, insbesondere S. 44–45, 60–65 und Kompetenz P3-KO
 
 ## Grenzen
 
-Die lokale Fassung ist ein Übungsangebot. Gruppenstände sind am Gerät zugänglich, exportierbar und veränderbar. Vornamen oder Kürzel verwenden. Keine vertraulichen Angaben eingeben. Die letzte Gruppe wird im Browser vorgemerkt. JSON enthält Gruppenangaben zum Versuch und Antworten ohne Einzelcheck. Ein PDF pro Gruppe mit Rollen und gemeinsamer Antwort erstellen und in Classroom übergeben. Nach Abschluss löschen. Ohne Netz sind externe NTL-Blätter nicht verfügbar. Auf GitHub verweisen die Materialkarten und die erst auf Wunsch angezeigten Lösungen auf die externen Produkt- und Aufbaufotos von NTL. Die 40-Minuten-Uhr ist pausierbar. Der Magnetversuch benötigt keine Freigabebestätigung.
+Die lokale Fassung ist ein Übungsangebot. Gruppenstände sind am Gerät zugänglich, exportierbar und veränderbar. Vornamen oder Kürzel verwenden. Keine vertraulichen Angaben eingeben. Die letzte Gruppe wird im Browser vorgemerkt. JSON enthält Gruppenangaben zum Versuch und Antworten ohne Einzelcheck. Ein PDF pro Gruppe mit Rollen und gemeinsamer Antwort erstellen und in Classroom übergeben. Nach Abschluss löschen. Ohne Netz sind externe NTL-Blätter nicht verfügbar. Auf GitHub verweisen die Materialkarten und die erst auf Wunsch angezeigten Lösungen auf die externen Produkt- und Aufbaufotos von NTL. Die Abschnittsuhr ist pausierbar. Der Magnetversuch benötigt keine Freigabebestätigung.
 
 Für zentrale Abgaben vorab schulischen Betreiber, Authentifizierung, Datenschutz, Aufbewahrung und Zuständigkeit festlegen. Danach getrennte Rollen, serverseitig kontrollierte Klassen- und Gruppenzugehörigkeit, versionierte Eingänge, Wiederholschutz und Löschung mit Testkonten prüfen. Keine echten Schülerdaten in Git. Aktuell kein Backend.
+
+## Schulvariante V3
+
+Alle neun elektrischen Lernwege nutzen das P3130-3M, den P3910-1J und einen Leitungssatz. Die Materialplanung rechnet je Gruppe ein Netzgerät. Die Herstellerlisten und Fotos bleiben als Originale erhalten. Für die neuen Varianten den Aufbau vor Ort prüfen, insbesondere die getrennten Anschlüsse an Mess- und Prüflücken. ELS 1.1, 1.3, 1.6 und 1.7 übernehmen 1,2 V DC von der früheren Quelle. Für ELS 2.1.1 sind 1, 2 und 3 V als didaktische Auswahl innerhalb des Herstellerbereichs vorgesehen. Nur nach Prüfung des realen Lastwiderstands verwenden. ELS 2.6 und 2.9 verwenden 6 V DC, ELS 6.1 3 V DC und ELS 6.2 9 V DC. Die übrigen Katalogeinträge bleiben unveränderte Herstellerreferenzen.
+
+Die Abschnittszeiten ersetzen den Gesamtcountdown. Die Zuteilung wird beim ersten Start eines Versuchs gespeichert und beim Fortsetzen wiederverwendet. V3 trennt wegen der Materialänderungen die Versuchsdaten von älteren Ständen.

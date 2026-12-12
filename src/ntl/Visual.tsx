@@ -15,7 +15,9 @@ export function Circuit() {
         }
       >
         <g stroke={closed ? "#ffda75" : "#b6cedf"} strokeWidth="3" fill="none">
-          <path d="M56 87V43H144M208 43H300V78M300 122V155H56V101M34 87H78M46 101H66" />
+          <path d="M56 72V43H144M208 43H300V78M300 122V155H56V116" />
+          <circle cx="56" cy="94" r="22" />
+          <path d="M43 90H69M43 99H50M53 99H60M63 99H70" />
           <circle
             cx="300"
             cy="100"
@@ -41,7 +43,7 @@ export function Circuit() {
             Schalter
           </text>
           <text x="80" y="99">
-            Quelle
+            DC 1,2 V
           </text>
           <text x="224" y="104">
             Lampe

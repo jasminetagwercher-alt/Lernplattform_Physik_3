@@ -36,8 +36,8 @@ export const modules: Record<string, Module> = {
     pages: "44–45",
     question: "Wann leuchtet die Lampe?",
     steps: [
-      "Lege Schalter, Lampe und Leitungsbausteine bei entnommener Quelle aus.",
-      "Plant einen Weg durch die Lampe und den Schalter zurück zur Quelle. Lass den Schalter offen und die Quelle von der Lehrkraft kontrollieren und einsetzen.",
+      "Lege Schalter, Lampe und Leitungsbausteine bei ausgeschaltetem Netzgerät aus.",
+      "Plant einen Weg durch die Lampe und den Schalter zurück zur Quelle. Lass den Schalter offen und die Schaltung von der Lehrkraft kontrollieren.",
       "Vergleiche nach Freigabe beide Schalterstellungen. Öffne den Schalter danach wieder.",
     ],
     rows: ["Schalter offen", "Schalter geschlossen"],
@@ -110,12 +110,12 @@ function observation(
 observation(
   "ELS 1.3",
   "Welche Spannung zeigt die Quelle?",
-  "Lies zuerst die aufgedruckte Nennspannung, dann den Messwert ab. Notiere beide in Volt.",
-  ["Aufdruck", "Messwert"],
-  ["Nennspannung", "gemessene Spannung"],
+  "Lies zuerst die Anzeige am Netzgerät und dann die am Voltmeter ab. Notiere beide in Volt.",
+  ["Netzgerät", "Voltmeter"],
+  ["Anzeige der Quelle", "unabhängiger Messwert"],
   [0, 1],
-  "Was steht auf der Quelle?",
-  "Die Nennspannung ist eine Herstellerangabe. Der Messwert kann davon abweichen.",
+  "Welches Gerät liefert die Spannung?",
+  "Die beiden Anzeigen sollten ungefähr übereinstimmen. Rundung und Messgenauigkeit können kleine Abweichungen erklären.",
   "Weshalb solltest du beide Werte getrennt notieren?",
 );
 observation(
@@ -144,7 +144,7 @@ observation(
   "ELS 2.1.1",
   "Wie hängt die Stromstärke von der Spannung ab?",
   "Erfasse drei Wertepaarungen am gleichen ohmschen Widerstand bei gleicher Temperatur. Vergleiche mit dem ersten Wert.",
-  ["Ausgangsspannung über 0 V", "Doppelte Spannung", "Dreifache Spannung"],
+  ["1 V", "2 V", "3 V"],
   ["einfache Stromstärke", "doppelte Stromstärke", "dreifache Stromstärke"],
   [0, 1, 2],
   "Vergleiche den Faktor der Spannung.",

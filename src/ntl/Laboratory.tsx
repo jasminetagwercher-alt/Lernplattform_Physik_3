@@ -1,3 +1,6 @@
+import { Power, supplyParts, setting } from "./Power";
+import pictures from "./images.json";
+import { minutes } from "./Team";
 import { Circuit, Plot } from "./Visual";
 import { useState, useEffect } from "react";
 import catalog from "./catalog.json";
@@ -28,7 +31,7 @@ function read(k: string) {
 function pack(x: Item) {
   return x.id === "MAS 1.1"
     ? ["P3410-1K   2 Rundstabmagnete · eigene Variante"]
-    : x.parts;
+    : supplyParts(x.id, x.parts);
 }
 function Parts({ x }: { x: Item }) {
   return (
@@ -39,7 +42,8 @@ function Parts({ x }: { x: Item }) {
         ))}
         {x.gear.map(
           (n, i) =>
-            n > 0 && (
+            n > 0 &&
+            (i !== 0 || !setting(x.id)) && (
               <li key={i}>
                 {n} × {labels[i + 3]}
               </li>
@@ -86,7 +90,10 @@ function Library() {
   const amount = (i: number) => stock[i] ?? (i < 3 ? "4" : "");
   const capacity = (v: Item) =>
     Math.min(
-      ...[...codes.map((c) => +v.needs.includes(c)), ...v.gear].map((n, i) =>
+      ...[
+        ...codes.map((c) => +v.needs.includes(c)),
+        ...(setting(v.id) ? [1, v.gear[1]] : v.gear),
+      ].map((n, i) =>
         n ? (amount(i) === "" ? NaN : Math.floor(+amount(i) / n)) : Infinity,
       ),
     );
@@ -168,6 +175,7 @@ function Library() {
             </p>
           )}
           <p>Bedarf pro Tisch · {x.needs.join(" + ")}</p>
+          <Power id={x.id} />
           <Parts x={x} />
           <p>
             Automatisch aus NTL-Listen erfasst.{" "}
@@ -220,16 +228,49 @@ function Library() {
                 <small>
                   {v.id}　 /　 {boxes[v.box]}
                 </small>
+                <button
+                  className="photoButton"
+                  aria-label={"Aufbau vergrößern " + v.id}
+                  onClick={(e) =>
+                    e.currentTarget.nextElementSibling instanceof
+                      HTMLDialogElement &&
+                    e.currentTarget.nextElementSibling.showModal()
+                  }
+                >
+                  <img
+                    className="setup"
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    src={(pictures as Record<string, string>)[v.id]}
+                    alt={"NTL-Originalaufbau · " + v.title}
+                  />
+                </button>
+                <dialog>
+                  <img
+                    className="bigPhoto"
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    src={(pictures as Record<string, string>)[v.id]}
+                    alt={v.title}
+                  />
+                  <p>
+                    {v.id} · NTL-Original{" "}
+                    {setting(v.id) ? "· Anschluss im Lernweg angepasst" : ""}
+                  </p>
+                  <form method="dialog">
+                    <button>Schließen</button>
+                  </form>
+                </dialog>
+                <small>
+                  NTL-Original {setting(v.id) ? "· Anschluss angepasst" : ""}
+                </small>
                 <h2>{m?.question || v.title}</h2>
+                <Power id={v.id} />
                 <p>
                   {m
                     ? "S. " + m.pages + " · 40 min + 10 min Reserve"
-                    : "Materialblatt"}
+                    : "NTL-Katalog · Originalaufbau"}
                 </p>
-                <details>
-                  <summary>{v.needs.join(" + ")}</summary>
-                  <Parts x={v} />
-                </details>
                 {m && (
                   <a className="go" href={"?labor=" + encodeURIComponent(v.id)}>
                     Lernweg öffnen →
@@ -326,8 +367,9 @@ function Run({ x }: { x: Item }) {
       group +
       "     " +
       new Date().toLocaleDateString("de-AT") +
-      "     Version 2",
+      "     Version 3",
     ...assignments(order).map((r) => r.title + " · " + r.name),
+    ...(setting(id) ? [setting(id) + " · P3130-3M"] : []),
     m.question,
     "#Unsere Vermutung",
     d.guess || "–",
@@ -369,7 +411,8 @@ function Run({ x }: { x: Item }) {
       alert("Bitte zuerst den Aufbau mit der Lehrkraft prüfen.");
       return;
     }
-    set({ step: String(n) });
+    if (n !== step)
+      set({ step: String(n), start: String(Date.now()), paused: "" });
     window.scrollTo(0, 0);
   }
   return (
@@ -424,7 +467,7 @@ function Run({ x }: { x: Item }) {
               new Set(members).size !== members.length
             }
             onClick={() => {
-              const k = ["ntl-v2", id, cls, group].join("/"),
+              const k = ["ntl-v3", id, cls, group].join("/"),
                 prev = read(k);
               const same =
                 prev.order?.split("|").sort().join("|") ===
@@ -437,10 +480,11 @@ function Run({ x }: { x: Item }) {
                 )
               )
                 return;
+              const chosen = same ? prev.order : draw(members, profile.last);
               try {
                 localStorage.setItem(
                   "ntl-team",
-                  JSON.stringify({ names, cls, group }),
+                  JSON.stringify({ names, cls, group, last: chosen }),
                 );
               } catch {
                 H(false);
@@ -451,13 +495,13 @@ function Run({ x }: { x: Item }) {
                   : {
                       step: "0",
                       start: String(Date.now()),
-                      order: draw(members),
+                      order: chosen,
                     },
               );
               K(k);
             }}
           >
-            Rollen auslosen oder fortsetzen →
+            Versuch starten oder fortsetzen →
           </button>
         </article>
       ) : (
@@ -468,10 +512,10 @@ function Run({ x }: { x: Item }) {
               ? "Gruppenstand lokal gespeichert"
               : "Speicherfehler – Stand exportieren!"}{" "}
           </p>
-          <Timer d={d} set={set} />
+          <Timer key={step} d={d} set={set} />
           <details key={key} open={step === 0}>
             <summary>Eure Rollen · {members.join(" · ")}</summary>
-            <Team order={order} again={() => set({ order: draw(members) })} />
+            <Team order={order} />
           </details>
           <button onClick={() => K("")}>Team ändern</button>
           <nav>
@@ -487,9 +531,10 @@ function Run({ x }: { x: Item }) {
           </nav>
           <article>
             <small>
-              STATION {step + 1} / 6　 ·　 {[4, 4, 10, 10, 6, 6][step]} MIN
+              STATION {step + 1} / 6　 ·　 {minutes[step]} MIN
             </small>
             <h2>{tabs[step]}</h2>
+            {step >= 1 && step <= 3 && <Power id={id} full={step === 2} />}
             {step === 0 && (
               <>
                 <p>
@@ -509,7 +554,8 @@ function Run({ x }: { x: Item }) {
                 <Gallery parts={pack(x)} d={d} set={set} />
                 {x.gear.map(
                   (n, i) =>
-                    n > 0 && (
+                    n > 0 &&
+                    (i !== 0 || !setting(x.id)) && (
                       <p key={i}>
                         Zusätzlich am Lehrertisch · {n} × {labels[i + 3]}
                       </p>
@@ -713,7 +759,7 @@ function Run({ x }: { x: Item }) {
                   new Blob([
                     JSON.stringify({
                       id,
-                      version: 1,
+                      version: 3,
                       d: { ...d, order: undefined },
                     }),
                   ]),
@@ -736,7 +782,7 @@ function Run({ x }: { x: Item }) {
                     if (!f || f.size > 500000) throw Error();
                     const v = JSON.parse(await f.text());
                     if (
-                      v.version !== 1 ||
+                      v.version !== 3 ||
                       v.id !== id ||
                       !Number.isInteger(+v.d.step) ||
                       +v.d.step < 0 ||
@@ -768,7 +814,7 @@ function Run({ x }: { x: Item }) {
                 ) {
                   for (const k of Object.keys(localStorage))
                     if (
-                      k.startsWith("ntl-v2/") &&
+                      k.startsWith("ntl-v3/") &&
                       k.endsWith("/" + cls + "/" + group)
                     )
                       localStorage.removeItem(k);

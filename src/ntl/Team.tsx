@@ -1,3 +1,5 @@
+import { Conversion } from "./Power";
+export const minutes = [4, 4, 10, 10, 6, 6];
 import { useEffect, useState } from "react";
 import images from "./images.json";
 import "./sun.css";
@@ -26,11 +28,20 @@ const roles = [
     "Frage nach den Ideen aller und fasse eure Vermutung zusammen.",
   ],
 ];
-export function draw(names: string[]) {
+export function draw(names: string[], last = "") {
   const a = [...names];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [a[i], a[j]] = [a[j], a[i]];
+  }
+  const previous = last.split("|");
+  if (
+    previous.length === a.length &&
+    previous.every((n) => a.includes(n)) &&
+    previous.some((n, i) => n === a[i])
+  ) {
+    const shift = 1 + Math.floor(Math.random() * (a.length - 1));
+    return previous.slice(shift).concat(previous.slice(0, shift)).join("|");
   }
   return a.join("|");
 }
@@ -40,7 +51,7 @@ export function assignments(order: string) {
     .slice(0, Math.max(4, a.length))
     .map(([title, text], i) => ({ title, text, name: a[i % a.length] }));
 }
-export function Team({ order, again }: { order: string; again: () => void }) {
+export function Team({ order }: { order: string }) {
   return (
     <section>
       <div className="jobs">
@@ -52,7 +63,6 @@ export function Team({ order, again }: { order: string; again: () => void }) {
           </div>
         ))}
       </div>
-      <button onClick={again}>Rollen neu auslosen</button>
     </section>
   );
 }
@@ -66,7 +76,8 @@ export function Timer({ d, set }: { d: Data; set: (v: Data) => void }) {
       0,
       Math.floor(((+d.paused || now) - (+d.start || now)) / 1000),
     ),
-    remaining = Math.max(0, 2400 - elapsed);
+    limit = minutes[+d.step || 0] * 60,
+    remaining = Math.max(0, limit - elapsed);
   return (
     <aside className="clock">
       <b>
@@ -81,10 +92,10 @@ export function Timer({ d, set }: { d: Data; set: (v: Data) => void }) {
           {d.paused
             ? "Pause"
             : remaining
-              ? "Minuten übrig · Ziel 40 min"
+              ? "Abschnitt " + (+d.step + 1) + " · " + limit / 60 + " min"
               : "In Ruhe fertigstellen"}
         </small>
-        <progress max="2400" value={remaining} />
+        <progress max={limit} value={remaining} />
       </div>
       <button
         onClick={() => {
@@ -225,7 +236,10 @@ export function Solution({ id }: { id: string }) {
               </details>
             </>
           ) : (
-            <Picture code={id} label="Aufbau von NTL" />
+            <>
+              <Conversion id={id} />
+              <Picture code={id} label="Aufbau von NTL" />
+            </>
           )}
         </>
       )}
