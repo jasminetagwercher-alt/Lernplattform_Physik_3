@@ -1,0 +1,207 @@
+.ntl {
+  max-width: 1120px;
+  margin: auto;
+  padding: 20px clamp(14px, 4vw, 48px) 70px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.ntl header,
+.ntl footer,
+.ntl nav,
+.ntl .pair {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.ntl header {
+  border-bottom: 1px solid #30445b;
+  padding-bottom: 18px;
+  margin-bottom: 32px;
+}
+.ntl a,
+.ntl small,
+.ntl strong {
+  color: #75e8d0;
+}
+.ntl a {
+  text-underline-offset: 4px;
+}
+.ntl h1 {
+  font-size: clamp(29px, 5vw, 52px);
+  line-height: 1.14;
+  margin: 12px 0 22px;
+  letter-spacing: -0.035em;
+}
+.ntl h2 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+.ntl .intro {
+  background:
+    radial-gradient(
+      circle at 87% 55%,
+      #52e5cf 0 6px,
+      transparent 7px 38px,
+      #60f5dc66 39px 40px,
+      transparent 41px 75px,
+      #50c7ce55 76px 77px,
+      transparent 78px 110px,
+      #50c7ce33 111px 112px,
+      transparent 113px
+    ),
+    linear-gradient(115deg, #112c44, #11434a);
+  padding: clamp(18px, 4vw, 40px);
+  border-radius: 24px;
+}
+.ntl .cards,
+.ntl .grid,
+.ntl .row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 15px;
+  align-items: center;
+}
+.ntl .cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  align-items: stretch;
+}
+.ntl article,
+.ntl details {
+  padding: clamp(14px, 3vw, 28px);
+  border: 1px solid #30465d;
+  border-radius: 20px;
+  background: #102239;
+  margin: 16px 0;
+}
+.ntl .cards article {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border-top: 4px solid #ffd36b;
+}
+.ntl article.box1 {
+  border-top-color: #6ad2ff;
+}
+.ntl article.box2 {
+  border-top-color: #76edbc;
+}
+.ntl article details {
+  padding: 10px;
+  font-size: 0.92rem;
+}
+.ntl .cards .go {
+  margin-top: auto;
+}
+.ntl summary,
+.ntl button {
+  cursor: pointer;
+}
+.ntl button,
+.ntl .go,
+.ntl input,
+.ntl select,
+.ntl textarea {
+  font: inherit;
+  border: 1px solid #3c5974;
+  background: #142e48;
+  color: white;
+  border-radius: 12px;
+  min-height: 44px;
+  padding: 10px 14px;
+  max-width: 100%;
+  min-width: 0;
+}
+.ntl input:not([type="checkbox"]),
+.ntl select,
+.ntl textarea {
+  display: block;
+  width: 100%;
+  background: #081629;
+  margin: 8px 0;
+}
+.ntl textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.ntl label {
+  display: block;
+  margin: 10px 0;
+}
+.ntl input[type="checkbox"] {
+  vertical-align: middle;
+  width: 22px;
+  accent-color: #72e6c6;
+}
+.ntl .go,
+.ntl button[aria-current] {
+  background: #76e9ce;
+  color: #062931;
+  font-weight: 750;
+  text-decoration: none;
+  text-align: center;
+}
+.ntl button:disabled {
+  opacity: 0.52;
+  cursor: default;
+}
+.ntl :is(button, a, summary):hover {
+  filter: brightness(1.25);
+}
+.ntl :focus-visible {
+  outline: 3px solid #ffd36b;
+  outline-offset: 3px;
+}
+.ntl .row {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr));
+  border-top: 1px solid #35485c;
+  padding: 14px 0;
+}
+.ntl .pair {
+  width: 160px;
+  flex-wrap: nowrap;
+}
+.ntl .pair b {
+  display: inline-block;
+  text-align: center;
+  width: 34px;
+  padding: 5px;
+  color: #0c1a28;
+}
+.ntl .N {
+  background: #ff9284;
+}
+.ntl .S {
+  background: #81caff;
+}
+.ntl li {
+  padding: 5px;
+}
+.ntl .warn {
+  color: #ffd36b;
+}
+@media (max-width: 680px) {
+  .ntl .intro {
+    background: #113947;
+  }
+  .ntl nav button {
+    flex: 1;
+    font-size: 0.86rem;
+    padding: 6px;
+  }
+}
+@media print {
+  body:has(.ntl) {
+    background: white;
+  }
+  .ntl {
+    color: black;
+  }
+  .ntl *:not(:has(.pack), .pack, .pack *) {
+    display: none !important;
+  }
+  .ntl .pack * {
+    color: black;
+  }
+}

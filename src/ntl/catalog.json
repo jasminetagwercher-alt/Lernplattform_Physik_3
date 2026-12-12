@@ -1,0 +1,2737 @@
+[
+ {
+  "id": "ELS 1.1",
+  "title": "Der einfache Stromkreis",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_1/SE_ELS_1_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ELS 1.2",
+  "title": "Wechselschalter (Umschalter)",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_2/SE_ELS_1_2_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1C 5 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 4 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2T 2 STB Umschalter"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ELS 1.3",
+  "title": "Die elektrische Spannung",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_3/SE_ELS_1_3_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 1.4",
+  "title": "Reihenschaltung von Spannungsquellen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_4/SE_ELS_1_4_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 3 STB Anschluss",
+   "P3910-1E 1 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk."
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 1.5",
+  "title": "Parallelschaltung von Spannungsquellen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_5/SE_ELS_1_5_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 1.6",
+  "title": "Die elektrische Stromstärke",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_6/SE_ELS_1_6_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-1C 4 STB Leitung gerade"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 1.7",
+  "title": "Leiter und Nichtleiter",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_7/SE_ELS_1_7_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3325-1A 1 Leiter und Nichtleiter, Satz",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig, mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ELS 1.8",
+  "title": "Leiten Flüssigkeiten den elektrischen Strom",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_1_8/SE_ELS_1_8_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3325-1A 1 Leiter und Nichtleiter, Satz, SE",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 4 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.1",
+  "title": "Das Ohm'sche Gesetz",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_1/SE_ELS_2_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3314-1A 1 Sicherungsdraht, D = 0,1 mm, L=50 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.1.1",
+  "title": "Messreihe zum Ohm'schen Gesetz",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_1_1/SE_ELS_2_1_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3314-1A 1 Sicherungsdraht, D = 0.1 mm, L=50 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.2",
+  "title": "Anwendung des Ohm'schen Gesetzes",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_2/SE_ELS_2_2_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3G 1 STB Widerstand 100 Ohm",
+   "P3910-3M 1 STB Widerstand 500 Ohm"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.3",
+  "title": "Der Widerstandswert von Drähten",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_3/SE_ELS_2_3_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3314-1A 1 Sicherungsdraht, D = 0,1 mm, L=50 m (Rolle rot)",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m (Rolle blau)",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 3 STB Anschluss",
+   "P3910-1C 5 STB Leitung gerade",
+   "P3910-1E 1 STB Leitung T-förmig",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 3 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.3.1",
+  "title": "Spezifischer Widerstand von Drähten",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_3_1/SE_ELS_2_3_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1B 1 Kupferdraht, D = 0,2 mm, L=30 m",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.4",
+  "title": "Ohm'sche Widerstände",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_4/SE_ELS_2_4_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-3O 1 STB Widerstand 1 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.5",
+  "title": "Die Glühlampe ist kein Ohm'scher Widerstand",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_5/SE_ELS_2_5_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.6",
+  "title": "Reihenschaltung von Glühlampen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_6/SE_ELS_2_6_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 2 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2A 2 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 2.7",
+  "title": "Reihenschaltung von Ohm'schen Widerständen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_7/SE_ELS_2_7_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-3O 1 STB Widerstand 1 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.8",
+  "title": "Spannungsteiler",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_8/SE_ELS_2_8_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-3O 1 STB Widerstand 1 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.8.1",
+  "title": "Stellbarer Widerstand",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_8_1/SE_ELS_2_8_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3R 1 STB Widerstand 10 kOhm",
+   "P3910-5A 1 STB Drehwiderstand 10 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.9",
+  "title": "Parallelschaltung von Glühlampen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_9/SE_ELS_2_9_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 2 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 2 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.10",
+  "title": "Parallelschaltung von Ohm'schen Widerständen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_10/SE_ELS_2_10_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-3O 1 STB Widerstand 1 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.11",
+  "title": "Gemischte Schaltung von Widerständen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_11/SE_ELS_2_11_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3G 1 STB Widerstand 100 Ohm",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-3O 1 STB Widerstand 1 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.12",
+  "title": "Warum schaltet man Spannungsquellen parallel?",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_12/SE_ELS_2_12_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3320-1A 2 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1C 5 STB Leitung gerade",
+   "P3910-1E 4 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2A 2 STB Lampenfassung E 10",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ELS 2.13",
+  "title": "Potentiometer-Modell",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_13/SE_ELS_2_13_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3314-1A 1 Sicherungsdraht, D = 0,1 mm, L=50 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3G 1 STB Widerstand 100 Ohm",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.13.1",
+  "title": "Beleuchtungsregelung mittels Potentiometer",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_13_1/SE_ELS_2_13_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1E 1 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-5F 1 STB Potentiometer 470 Ohm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 2.13.2",
+  "title": "Unbelastetes Potentiometer",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_13_2/SE_ELS_2_13_2_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-3G 1 STB Widerstand 100 Ohm",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-5F 1 STB Potentiometer 470 Ohm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.13.3",
+  "title": "Belastetes Potentiometer",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_13_3/SE_ELS_2_13_3_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1E 1 STB Leitung T-förmig",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3R 1 STB Widerstand 10 kOhm",
+   "P3910-5F 1 STB Potentiometer 470 Ohm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 2.14",
+  "title": "Innenwiderstand von Spannungsquellen (Klemmenspannung)",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_14/SE_ELS_2_14_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.15",
+  "title": "Innenwiderstand eines Voltmeters",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_15/SE_ELS_2_15_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-3R 1 STB Widerstand 10 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.16",
+  "title": "Innenwiderstand eines Amperemeters",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_16/SE_ELS_2_16_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-3O 1 STB Widerstand 1 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.17",
+  "title": "Messbereichserweiterung eines Voltmeters",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_17/SE_ELS_2_17_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-3R 1 STB Widerstand 10 kOhm"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.18",
+  "title": "Messbereichserweiterung eines Amperemeters",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_18/SE_ELS_2_18_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 5 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-5A 1 STB Drehwiderstand 10 kOhm",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 2.19",
+  "title": "Wheatstone'sche Brückenschaltung",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_2_19/SE_ELS_2_19_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 5 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1E 3 STB Leitung T-förmig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-3G 1 STB Widerstand 100 Ohm",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3910-3O 1 STB Widerstand 1 kOhm",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 3.1",
+  "title": "Elektrische Energie wird in Wärmeenergie umgewandelt",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_1/SE_ELS_3_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.2",
+  "title": "Elektrische Energie wird in Lichtenergie umgewandelt",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_2/SE_ELS_3_2_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.3",
+  "title": "Leitungsdraht und Widerstandsdraht",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_3/SE_ELS_3_3_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1B 1 Kupferdraht, D = 0,2 mm, L=30 m",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 3 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.4",
+  "title": "Wärmeentwicklung bei verschiedenem Drahtquerschnitt",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_4/SE_ELS_3_4_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 3 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.5",
+  "title": "Die Schmelzsicherung",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_5/SE_ELS_3_5_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3314-1A 1 Sicherungsdraht, D = 0,1 mm, L=50 m",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 4 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 4.1",
+  "title": "Leistung von Glühlämpchen",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_4_1/SE_ELS_4_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 2 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 2 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 4.2",
+  "title": "Elektrische Arbeit",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_4_2/SE_ELS_4_2_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1C 1 Widerstandsdraht (Konstantan), D = 0,2 mm, L=30 m",
+   "P3325-2C 1 Elektrolysetrog, SE",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 5.1",
+  "title": "Ein elektrolytisches Element",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_5_1/SE_ELS_5_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 5.1.1",
+  "title": "Voltaelement",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_5_1_1/SE_ELS_5_1_1_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 5.2",
+  "title": "Elektrolyse",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_5_2/SE_ELS_5_2_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 5.3",
+  "title": "Galvanisieren",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_5_3/SE_ELS_5_3_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 5.4",
+  "title": "Modell eines Bleiakkumulators",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_5_4/SE_ELS_5_4_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 5.5",
+  "title": "Spannungsreihe",
+  "box": 0,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_5_5/SE_ELS_5_5_DE.pdf",
+  "needs": [
+   "P9901-4D"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen, Set 6 Stk.",
+   "P3325-2A 1 Elektroden, Satz 9 Stk.",
+   "P3325-2C 1 Elektrolysetrog",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "MAS 1.1",
+  "title": "Magnete, Magnetpole",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_1/SE_MAS_1_1_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-5M 1 Taschenkompass",
+   "P3430-1C 1 Büroklammern, Satz 10 Stk., in Dose"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 1.2",
+  "title": "Wechselwirkung von Magnetpolen",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_2/SE_MAS_1_2_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-1L 1 Auflageplatte für Rundstabmagnete",
+   "P3410-5M 1 Taschenkompass"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 1.3",
+  "title": "Magnetische Anziehungskraft",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_3/SE_MAS_1_3_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-1L 1 Auflageplatte für Rundstabmagnete",
+   "P3410-2M 1 Lagerhülse für Stabmagnete",
+   "P3410-5M 1 Taschenkompass",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3911-3F 1 Steckerstift mit Nadel",
+   "P3430-1C 1 Büroklammern, Satz 10 Stk., in Dose",
+   "P6300-1B 1 STB - Oberteil mit Buchse"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 1.3.1",
+  "title": "Kraftwirkung durch Magnete",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_3_1/SE_MAS_1_3_1_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3430-1C 1 Büroklammern, Satz 10 Stk., in Dose",
+   "P3410-2C 1 Magnetfeldsonde, SE",
+   "P3410-1N 1 Eisennägel in Dose, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 1.4",
+  "title": "Fernwirkung eines Magneten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_4/SE_MAS_1_4_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3430-1B 1 Büroklammer mit Schnur",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3410-1L 1 Auflageplatte für Rundstabmagnete",
+   "P3413-1P 1 Magnetfeldplatte \"kompakt\"",
+   "P3911-3F 1 Steckerstift mit Nadel",
+   "P3410-2M 1 Lagerhülse für Stabmagnete",
+   "P6300-1B 1 STB - Oberteil mit Buchse"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 1.5",
+  "title": "Abschirmung des Magnetfeldes",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_5/SE_MAS_1_5_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1W 1 Weicheisenring, SE",
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3430-1C 1 Büroklammern, Satz 10 Stk., in Dose",
+   "P3413-1P 1 Magnetfeldplatte \"kompakt\"",
+   "P3410-1N 1 Eisennägel in Dose, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 1.6",
+  "title": "Schwebender Magnet",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_1_6/SE_MAS_1_6_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-1L 2 Auflageplatte für Rundstabmagnete",
+   "P3308-2P 1 Reagenzglas KS, 16 x 150 mm"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 2.1",
+  "title": "Magnetische Influenz",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_2_1/SE_MAS_2_1_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-1N 1 Eisennägel in Dose, SE",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3410-1L 2 Auflageplatte für Rundstabmagnete",
+   "P3410-2C 1 Magnetfeldsonde, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 2.2",
+  "title": "Erzeugung eines Magneten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_2_2/SE_MAS_2_2_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-5M 1 Taschenkompass",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3430-1C 1 Büroklammern, Satz 10 Stk., in Dose"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 2.3",
+  "title": "Das Innere eines Stabmagneten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_2_3/SE_MAS_2_3_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2E 4 Gewindebolzen magnetisierbar, L=40 mm",
+   "P3410-5M 1 Taschenkompass"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 2.4",
+  "title": "Elementarmagnete",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_2_4/SE_MAS_2_4_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2F 1 Dose mit Eisenfeilspänen, SE",
+   "P3410-5M 1 Taschenkompass"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.1",
+  "title": "Magnetfeld eines Stabmagneten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_1/SE_MAS_3_1_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2C 1 Magnetfeldsonde, SE",
+   "P3410-1L 1 Auflageplatte für Rundstabmagnete"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.2",
+  "title": "Magnetische Kraftlinien",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_2/SE_MAS_3_2_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-1L 1 Auflageplatte für Rundstabmagnete",
+   "P3430-1C 1 Büroklammern, Satz 10 Stk., in Dose"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.3",
+  "title": "Kraftlinien um einen Stabmagneten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_3/SE_MAS_3_3_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3413-1P 1 Magnetfeldplatte \"compact\"",
+   "P3410-1L 1 Auflageplatte für Rundstabmagnete"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.4",
+  "title": "Magnetfeld zwischen Magnetpolen",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_4/SE_MAS_3_4_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-1L 2 Auflageplatte für Rundstabmagnete",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3413-1P 1 Magnetfeldplatte \"compact\"",
+   "P3410-2C 1 Magnetfeldsonde, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.4.1",
+  "title": "Kraftlinien um einen Hufeisenmagneten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_4_1/SE_MAS_3_4_1_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3911-1L 2 Polblech SE, 60 x 25 mm",
+   "P3413-1P 1 Magnetfeldplatte \"compact\"",
+   "P3410-2C 1 Magnetfeldsonde, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.5",
+  "title": "Das Magnetfeld der Erde",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_5/SE_MAS_3_5_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3411-2A 1 Globus für Erdmagnetismus, 85 mm",
+   "P3410-2C 1 Magnetfeldsonde, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.6",
+  "title": "Der Magnet als Kompass",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_6/SE_MAS_3_6_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-5M 1 Taschenkompass",
+   "P3410-2C 1 Magnetfeldsonde, SE",
+   "P3410-1N 1 Eisennägel in Dose, SE",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm",
+   "P3410-1W 1 Weicheisenring, SE"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "MAS 3.7",
+  "title": "Magnetisierungsarten",
+  "box": 1,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_MAS_3_7/SE_MAS_3_7_DE.pdf",
+  "needs": [
+   "P9902-5M"
+  ],
+  "parts": [
+   "P3410-2C 1 Magnetfeldsonde, SE",
+   "P3417-1G 1 Gummiplatte magnetisch",
+   "P3417-1F 1 Magnetfeld-Film",
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3911-1L 1 Polblech SE, 60 x 25 mm"
+  ],
+  "extra": false,
+  "gear": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.6",
+  "title": "Modell einer Bimetallsicherung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_6/SE_ELS_3_6_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P2420-1A 1 Bimetallstreifen SE",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 2 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 3 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1E 3 STB Leitung T-förmig",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 1 Krokoklemme blank, mit 4-mm-Steckerstift",
+   "P3911-3J 1 STB mit Heizwendel"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.7",
+  "title": "Bimetallthermostat",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_7/SE_ELS_3_7_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P2420-1A 1 Bimetallstreifen SE",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3E 1 Kontaktstift SE",
+   "P3911-3J 1 STB mit Heizwendel"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 3.8",
+  "title": "Bimetall-Feuermelder",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_3_8/SE_ELS_3_8_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P2420-1A 1 Bimetallstreifen SE",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3E 1 Kontaktstift SE"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 4.1.1",
+  "title": "Leistung eines Elektromotors",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_4_1_1/SE_ELS_4_1_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1T 1 STB mit Experimentiermotor"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 6.1",
+  "title": "Der elektrische Strom erzeugt ein Magnetfeld",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_1/SE_ELS_6_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1B 1 Kupferdraht, D = 0,2 mm, L=30 m",
+   "P3410-5M 1 Taschenkompass",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 6.2",
+  "title": "Das Magnetfeld einer Spule",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_2/SE_ELS_6_2_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-2C 1 Magnetfeldsonde, SE",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3A 1 Halter mit Schlitz und Loch",
+   "P3911-3B 1 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 6.3",
+  "title": "Ein magnetisch betätigter Schalter",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_3/SE_ELS_6_3_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3911-3A 1 Halter mit Schlitz und Loch",
+   "P3911-3B 1 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 6.4",
+  "title": "Das Relais",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_4/SE_ELS_6_4_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1G 1 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3A 1 Halter mit Schlitz und Loch",
+   "P3911-3B 1 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "ELS 6.5",
+  "title": "Das Relais mit Arbeits- und Ruhekontakt",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_5/SE_ELS_6_5_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 2 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1E 1 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 3 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 2 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3A 1 Halter mit Schlitz und Loch",
+   "P3911-3B 1 STB mit Klemmbuchse",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "ELS 6.6",
+  "title": "Selbstunterbrecher-Schaltung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_6/SE_ELS_6_6_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 1 Krokoklemme blank, mit 4-mm-Steckerstift",
+   "P3911-3E 1 Kontaktstift SE"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 6.7",
+  "title": "Wechselstrom-Summer",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_7/SE_ELS_6_7_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 1 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3A 1 Halter mit Schlitz und Loch",
+   "P3911-3B 1 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 6.8",
+  "title": "Modell einer Magnetsicherung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_6_8/SE_ELS_6_8_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1810-1A 1 Blattfeder Stahl, 0,2 mm",
+   "P1810-1B 1 Blattfeder Messing SE",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 3 STB Anschluss",
+   "P3910-1C 5 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3A 2 Halter mit Schlitz und Loch",
+   "P3911-3B 2 STB mit Klemmbuchse",
+   "P3911-3D 1 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 7.1",
+  "title": "Motorische Wirkung des elektrischen Stromes",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_7_1/SE_ELS_7_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3316-1B 1 Kupferdraht, D = 0,2 mm, L=30 m",
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 7.1.1",
+  "title": "Lorentz-Kraft",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_7_1_1/SE_ELS_7_1_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2K 2 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter Ein / Aus",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3D 2 Krokoklemme blank, mit 4-mm-Steckerstift"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 7.2",
+  "title": "Prinzip eines Elektromotors",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_7_2/SE_ELS_7_2_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2M 1 Lagerhülse für Stabmagnete",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3F 1 Steckerstift mit Nadel",
+   "P6300-1B 1 STB - Oberteil mit Buchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 7.3",
+  "title": "Modell eines Elektromotors",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_7_3/SE_ELS_7_3_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1L 2 Polblech SE, 60 x 25 mm",
+   "P3911-1N 2 Bürste für Motor/Generator",
+   "P3911-1O 1 Kommutatorscheibe, SE",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-1Q 1 Magnethalter drehbar",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3B 2 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 7.3.1",
+  "title": "Gleichstrommotor",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_7_3_1/SE_ELS_7_3_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P2610-2B 1 Strömungsspiralen, Satz",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-2C 1 Magnetfeldsonde, SE",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1T 1 STB mit Experimentiermotor"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 7.6",
+  "title": "Modell eines Dreheisen-Messinstrumentes",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_7_6/SE_ELS_7_6_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1P 2 Lagerstift SE",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.1",
+  "title": "Induktion",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_1/SE_ELS_8_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.1.1",
+  "title": "Induktionsspannung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_1_1/SE_ELS_8_1_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 8.2",
+  "title": "Generator-Prinzip",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_2/SE_ELS_8_2_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2M 1 Lagerhülse für Stabmagnete",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 4 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3F 1 Steckerstift mit Nadel"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.3",
+  "title": "Wechselstromgenerator (Innenpolmaschine)",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_3/SE_ELS_8_3_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2M 1 Lagerhülse für Stabmagnete",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3F 1 Steckerstift mit Nadel"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.4",
+  "title": "Wechselstromgenerator (Aussenpolmaschine)",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_4/SE_ELS_8_4_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1L 2 Polblech SE, 60 x 25 mm",
+   "P3911-1N 2 Bürste für Motor/Generator",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-1Q 1 Magnethalter drehbar",
+   "P3911-1R 1 Schleifringscheibe, SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3B 2 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.5",
+  "title": "Gleichstromgenerator",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_5/SE_ELS_8_5_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 1 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1L 2 Polblech SE, 60 x 25 mm",
+   "P3911-1N 2 Bürste für Motor/Generator",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-1Q 1 Magnethalter drehbar",
+   "P3911-1O 1 Kommutatorscheibe, SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-3B 2 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.6",
+  "title": "Generator mit Elektromagnet",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_6/SE_ELS_8_6_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1L 2 Polblech SE, 60 x 25 mm",
+   "P3911-1N 2 Bürste für Motor/Generator",
+   "P3911-1O 1 Kommutatorscheibe, SE",
+   "P3911-1P 2 Lagerstift SE",
+   "P3911-1R 1 Schleifringscheibe, SE",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3B 1 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.6.1",
+  "title": "Innenpolmaschine mit Elektromagnet",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_6_1/SE_ELS_8_6_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1L 2 Polblech SE, 60 x 25 mm",
+   "P3911-1N 2 Bürste für Motor/Generator",
+   "P3911-1P 2 Lagerstift SE",
+   "P3911-1R 1 Schleifringscheibe, SE",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3B 1 STB mit Klemmbuchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.7",
+  "title": "Induktion bei Gleichstrom",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_7/SE_ELS_8_7_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.8",
+  "title": "Transformator",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_8/SE_ELS_8_8_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 8.9",
+  "title": "Transformator 1:1",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_9/SE_ELS_8_9_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1D 2 STB Leitung gerade mit Buchse",
+   "P3910-1F 1 STB Leitung t-förmig mit Buche",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 4 STB Leitung winkelig mit Buchse",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 8.10",
+  "title": "Der unbelastete Transformator",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_10/SE_ELS_8_10_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1A 1 Glühlampe 1,5-2,5 V/50-70 mA, E10",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 4 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 2 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.11",
+  "title": "Auch die Stromstärke wird transformiert",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_11/SE_ELS_8_11_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 4 STB Anschluss",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 3 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "ELS 8.12",
+  "title": "Die Spule an Gleichspannung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_12/SE_ELS_8_12_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 8.13",
+  "title": "Ausschaltspitzen durch Selbstinduktion",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_13/SE_ELS_8_13_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 3 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-2C 1 STB mit Glimmlampe",
+   "P3910-2K 1 STB Batterie (Akku) 1,2 V",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 8.13.1",
+  "title": "Lenzsche Regel",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_13_1/SE_ELS_8_13_1_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5M",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3410-1K 2 Rundstabmagnet, AlNiCo, D=10 mm, L=50 mm",
+   "P3410-2M 1 Lagerhülse für Stabmagnete",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1C 2 STB Leitung gerade",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3911-1K 1 Eisenkern massiv, L=50 mm",
+   "P3911-1P 1 Lagerstift SE",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot",
+   "P3911-3F 1 Steckerstift mit Nadel",
+   "P6300-1B 1 STB - Oberteil mit Buchse"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.13.2",
+  "title": "Bremswirkung durch Selbstinduktion",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_13_2/SE_ELS_8_13_2_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P1120-2C 1 Teller für Schlitzgewichte, 10 g, SE",
+   "P1120-2D 1 Schlitzgewicht 10 g, SE",
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1C 1 STB Leitung gerade",
+   "P3910-1E 2 STB Leitung T-förmig",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-2S 1 STB Taster",
+   "P3911-1T 1 STB mit Experimentiermotor",
+   "P7100-1A 1 Schnur, Rolle, sehr reißfest",
+   "P7502-1A 1 Schere SE"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 8.14",
+  "title": "Die Spule an Wechselspannung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_14/SE_ELS_8_14_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3320-1I 1 Glühlampe 10 V/50 mA, E 10",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-2A 1 STB Lampenfassung E 10",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3R 1 STB Widerstand 10 kOhm",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ELS 8.15",
+  "title": "Wechselstromwiderstand einer Spule",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_15/SE_ELS_8_15_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk.",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1G 2 STB Leitung winkelig",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2K 1 STB für Spule 2 x 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau",
+   "P3911-2S 1 Spule 2 x 800 Windungen, SE, rot"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ELS 8.16",
+  "title": "Widerstand und Induktivität an Wechselspannung",
+  "box": 2,
+  "url": "https://ntl.at/xperiments/assets/versuchsdaten/SE_ELS_8_16/SE_ELS_8_16_DE.pdf",
+  "needs": [
+   "P9901-4D",
+   "P9902-5P"
+  ],
+  "parts": [
+   "P3310-1S 1 Verbindungsleitungen SE, Set 6 Stk. 10 V ~",
+   "P3310-2E 1 Verbindungsleitung SE, 25 cm, schwarz",
+   "P3910-1A 1 Steckplatte, klein",
+   "P3910-1B 2 STB Anschluss",
+   "P3910-1D 1 STB Leitung gerade mit Buchse",
+   "P3910-1H 2 STB Leitung winkelig mit Buchse",
+   "P3910-1J 1 STB Leitung unterbrochen mit 2 Buchsen",
+   "P3910-2R 1 STB Schalter EIN/AUS",
+   "P3910-3M 1 STB Widerstand 500 Ohm",
+   "P3911-1J 1 U-Kern mit Joch und Spannbügel",
+   "P3911-2J 1 STB für Spule 800 Windungen",
+   "P3911-2R 1 Spule 800 Windungen, SE, blau"
+  ],
+  "extra": true,
+  "gear": [
+   1,
+   2
+  ]
+ }
+]
