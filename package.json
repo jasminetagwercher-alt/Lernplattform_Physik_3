@@ -5,16 +5,17 @@
   "type": "module",
   "scripts": {
     "dev": "vite --open /app.html",
-    "validate:content": "tsx scripts/validate-content.ts",
+    "validate:content": "node --import tsx scripts/validate-content.ts",
     "build": "npm run validate:content && tsc -b && vite build && cp dist/app.html dist/index.html",
     "preview": "vite preview"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.4",
-    "vite": "^7.1.7",
-    "typescript": "^5.9.2",
+    "jspdf": "^4.2.1",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7"
   },
   "devDependencies": {
     "@types/react": "^19.1.16",

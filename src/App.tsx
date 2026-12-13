@@ -141,6 +141,7 @@ export default function App() {
             <small>Lernplattform</small>
           </span>
         </button>
+        <a className="back-button" href="?labor">NTL · Versuchslabor →</a>
       </header>
 
       {view === "home" && (

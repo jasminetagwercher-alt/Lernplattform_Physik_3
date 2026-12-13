@@ -1,0 +1,194 @@
+.ntl svg.mark,
+.ntl article svg.mark:not(.solution svg),
+.ntl .solution svg.mark {
+  display: inline-block;
+  width: 2em;
+  height: 2em;
+  vertical-align: middle;
+  padding: 0.35em;
+  border-radius: 12px;
+  background: #d9e8ff;
+  color: #234c9a;
+  margin: 0 0.45em 0 0;
+  flex-shrink: 0;
+}
+.ntl .jobs small {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #1a3055;
+}
+.ntl .jobs svg.mark {
+  width: 3em !important;
+  height: 3em !important;
+  background: white !important;
+  padding: 0.65em !important;
+  box-shadow: 0 3px 4px #17216914;
+}
+.ntl nav button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  font-size: 0.93rem;
+}
+.ntl svg.mark.idea,
+.ntl svg.mark.time {
+  background: #ffed9f;
+  color: #734200;
+}
+.ntl svg.mark.eye,
+.ntl svg.mark.chart {
+  background: #baf4e1;
+  color: #005246;
+}
+.ntl svg.mark.note {
+  background: #ffe5ef;
+  color: #902654;
+}
+.ntl .guideType {
+  display: flex;
+  align-items: center;
+}
+.ntl .compare,
+.ntl .device {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: center;
+}
+.ntl .compare button {
+  background: white;
+  border: 2px solid #d6def3;
+  color: #452db2;
+}
+.ntl .compare button img {
+  margin: 0 auto;
+}
+.ntl .compare dialog img {
+  max-height: 52vh;
+}
+.ntl .meterHelp {
+  background: #edf3ff;
+  padding: clamp(10px, 2vw, 24px);
+  border-radius: 20px;
+  margin: 18px 0;
+}
+.ntl .meterHelp h3 {
+  margin-top: 0;
+}
+.ntl .instrument {
+  background: white;
+  padding: 16px;
+  border: 1px solid #ccd9f2;
+  border-radius: 16px;
+  margin: 10px 0 20px;
+}
+.ntl .device {
+  grid-template-columns: minmax(180px, 30%) 1fr;
+}
+.ntl .device ol {
+  padding-left: 22px;
+}
+.ntl .device li::marker {
+  font-weight: bold;
+  color: #4834b8;
+}
+.ntl .face {
+  position: relative;
+  aspect-ratio: 440/650;
+  background-size: 363.636% auto;
+  background-position: 32.76% 57.68%;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 276px;
+  margin: auto;
+}
+.ntl .face i {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid white;
+  color: white;
+  background: #5835cf;
+  width: 26px;
+  height: 26px;
+  text-align: center;
+  line-height: 22px;
+  font-style: normal;
+  font-weight: bold;
+  transform: translate(-50%, 25%);
+  box-shadow: 0 0 0 2px #1e2852;
+}
+.ntl .face i:first-child {
+  transform: translate(-50%, -145%);
+}
+.ntl .dialModel {
+  color: white;
+  background: #162e50;
+  padding: 12px;
+  text-align: center;
+  border-radius: 18px;
+  font-size: 0.85rem;
+}
+.ntl .dialModel > div:first-of-type {
+  background: #dcf6ef;
+  color: #0f323a;
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+.ntl .ports {
+  display: flex;
+  justify-content: space-between;
+}
+.ntl .ports span {
+  padding: 5px;
+  border-radius: 9px;
+}
+.ntl .ports .red {
+  background: #ad1030;
+}
+.ntl .ports .black {
+  background: black;
+}
+@media (max-width: 720px) {
+  .ntl .compare,
+  .ntl .device {
+    grid-template-columns: 1fr;
+  }
+  .ntl .device > * {
+    max-width: 240px;
+    margin: auto;
+  }
+  .ntl .clock svg.mark {
+    display: none;
+  }
+  .ntl nav button {
+    flex: 1 1 43%;
+  }
+  .ntl .jobs small {
+    flex-wrap: wrap;
+  }
+}
+.ntl .face .needle {
+  position: absolute;
+  left: 49%;
+  bottom: 47%;
+  width: 2%;
+  height: 18%;
+  background: #ffdf49;
+  border-radius: 12px;
+  transform-origin: center bottom;
+  box-shadow: 0 0 0 1px #171827;
+}
+@font-face {
+  font-family: LaborSymbol;
+  src: url("./Labor.ttf") format("truetype");
+  unicode-range: U+2393;
+}
+.ntl,
+.ntl button,
+.ntl textarea,
+.ntl select,
+.ntl input {
+  font-family: LaborSymbol, "Trebuchet MS", system-ui, sans-serif;
+}
